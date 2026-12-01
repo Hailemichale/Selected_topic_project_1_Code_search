@@ -206,7 +206,7 @@ A bandit can score well on a poorly designed reward without being useful to a de
 ## Demo Videos
 
 - **Project 1 Demo:** `cs/demo/2026-11-13 14-48-26.mkv`
-- **Project 2 Demo (8–10 min unlisted video):** [Watch on Google Drive](https://drive.google.com/file/d/14bDKu-Oaqm6CqeenxtMdYkFyzTf3VIit/view?usp=sharing) (also listed in `cs/demo/README.md`)
+- **Project 2 Demo (8–10 min unlisted video):** `cs/demo/project_2_REC.mp4` | [Watch on Google Drive](https://drive.google.com/file/d/14bDKu-Oaqm6CqeenxtMdYkFyzTf3VIit/view?usp=sharing) (also listed in `cs/demo/README.md`)
 
 ## References
 
