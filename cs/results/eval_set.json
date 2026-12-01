@@ -1,0 +1,4913 @@
+{
+  "total_functions": 1226,
+  "dev_count": 613,
+  "test_count": 613,
+  "dev_queries": [
+    {
+      "id": "ma/mrecords.py:_guessvartypes:603",
+      "query": "Tries to guess the dtypes of the str_ ndarray arr."
+    },
+    {
+      "id": "lib/_shape_base_impl.py:kron:1086",
+      "query": "Kronecker product of two arrays."
+    },
+    {
+      "id": "lib/_npyio_impl.py:items:289",
+      "query": "D.items() returns a set-like object providing a view on the items"
+    },
+    {
+      "id": "lib/_stride_tricks_impl.py:as_strided:38",
+      "query": "Create a view into the array with the given shape and strides."
+    },
+    {
+      "id": "lib/_histograms_impl.py:_get_bin_edges:361",
+      "query": "Computes the bins used internally by histogram."
+    },
+    {
+      "id": "polynomial/polyutils.py:_valnd:473",
+      "query": "Helper function used to implement the <type>val<n>d functions."
+    },
+    {
+      "id": "f2py/symbolic.py:symbols:732",
+      "query": "Return a set of symbols contained in self."
+    },
+    {
+      "id": "testing/_private/utils.py:record:2327",
+      "query": "Append a new recording filter or apply it if the state is entered."
+    },
+    {
+      "id": "lib/_function_base_impl.py:_get_indexes:4736",
+      "query": "Get the valid indexes of arr neighbouring virtual_indexes."
+    },
+    {
+      "id": "_core/getlimits.py:_float_to_float:92",
+      "query": "Converts float to float."
+    },
+    {
+      "id": "f2py/symbolic.py:as_complex:1003",
+      "query": "Return object as COMPLEX expression (complex literal constant)."
+    },
+    {
+      "id": "lib/_twodim_base_impl.py:eye:165",
+      "query": "Return a 2-D array with ones on the diagonal and zeros elsewhere."
+    },
+    {
+      "id": "polynomial/chebyshev.py:chebroots:1668",
+      "query": "Compute the roots of a Chebyshev series."
+    },
+    {
+      "id": "_core/_internal.py:shape:336",
+      "query": "(c_intp*self.ndim): A ctypes array of length self.ndim where the basetype is the C-integer corresponding to dtype('p') on this platform (see ~numpy.ctypeslib.c_intp)."
+    },
+    {
+      "id": "linalg/_linalg.py:inv:497",
+      "query": "Compute the inverse of a matrix."
+    },
+    {
+      "id": "_core/fromnumeric.py:round:3619",
+      "query": "Evenly round to the given number of decimals."
+    },
+    {
+      "id": "ma/core.py:default_fill_value:252",
+      "query": "Return the default fill value for the argument object."
+    },
+    {
+      "id": "_core/arrayprint.py:_array_repr_implementation:1569",
+      "query": "Internal version of array_repr() that allows overriding array2string."
+    },
+    {
+      "id": "polynomial/chebyshev.py:chebpts2:1888",
+      "query": "Chebyshev points of the second kind."
+    },
+    {
+      "id": "polynomial/hermite.py:hermval3d:1005",
+      "query": "Evaluate a 3-D Hermite series at points (x, y, z)."
+    },
+    {
+      "id": "polynomial/_polybase.py:has_samedomain:209",
+      "query": "Check if domains match."
+    },
+    {
+      "id": "ma/mrecords.py:fromtextfile:660",
+      "query": "Creates a mrecarray from data stored in the file filename."
+    },
+    {
+      "id": "lib/_datasource.py:_possible_names:290",
+      "query": "Return a tuple containing compressed filename variations."
+    },
+    {
+      "id": "lib/_function_base_impl.py:_arg_trim_zeros:1846",
+      "query": "Return indices of the first and last non-zero element."
+    },
+    {
+      "id": "ma/core.py:copy:6876",
+      "query": "Copy is a no-op on the maskedconstant, as it is a scalar"
+    },
+    {
+      "id": "lib/_histograms_impl.py:_hist_bin_stone:122",
+      "query": "Histogram bin estimator based on minimizing the estimated integrated squared error (ISE)."
+    },
+    {
+      "id": "ma/core.py:sharedmask:3730",
+      "query": "Share status of the mask (read-only)."
+    },
+    {
+      "id": "lib/format.py:descr_to_dtype:303",
+      "query": "Returns a dtype based off the given description."
+    },
+    {
+      "id": "_core/strings.py:translate:1595",
+      "query": "For each element in a, return a copy of the string where all characters occurring in the optional argument deletechars are removed, and the remaining characters have been mapped through the given translation table."
+    },
+    {
+      "id": "polynomial/polyutils.py:_vander_nd:364",
+      "query": "A generalization of the Vandermonde matrix for N dimensions"
+    },
+    {
+      "id": "_core/records.py:fromarrays:572",
+      "query": "Create a record array from a (flat) list of arrays"
+    },
+    {
+      "id": "polynomial/_polybase.py:mapparms:822",
+      "query": "Return the mapping parameters."
+    },
+    {
+      "id": "ma/core.py:max:6004",
+      "query": "Return the maximum along a given axis."
+    },
+    {
+      "id": "linalg/_linalg.py:cond:1886",
+      "query": "Compute the condition number of a matrix."
+    },
+    {
+      "id": "linalg/_linalg.py:vecdot:3584",
+      "query": "Computes the vector dot product."
+    },
+    {
+      "id": "_core/multiarray.py:bincount:920",
+      "query": "bincount(x, /, weights=None, minlength=0)"
+    },
+    {
+      "id": "testing/_private/utils.py:filter:2304",
+      "query": "Add a new suppressing filter or apply it if the state is entered."
+    },
+    {
+      "id": "ma/core.py:__getitem__:6622",
+      "query": "Get the index."
+    },
+    {
+      "id": "conftest.py:warnings_errors_and_rng:156",
+      "query": "Filter out the wall of DeprecationWarnings."
+    },
+    {
+      "id": "ma/core.py:concatenate:7348",
+      "query": "Concatenate a sequence of arrays along the given axis."
+    },
+    {
+      "id": "ma/core.py:recordmask:3608",
+      "query": "Get or set the mask of the array if it has no named fields."
+    },
+    {
+      "id": "ma/timer_comparison.py:test_5:237",
+      "query": "Tests inplace w/ scalar"
+    },
+    {
+      "id": "ma/core.py:ids:4963",
+      "query": "Return the addresses of the data and mask areas."
+    },
+    {
+      "id": "polynomial/legendre.py:legval:830",
+      "query": "Evaluate a Legendre series at points x."
+    },
+    {
+      "id": "_core/numeric.py:flatnonzero:647",
+      "query": "Return indices that are non-zero in the flattened version of a."
+    },
+    {
+      "id": "ma/core.py:__setmask__:3521",
+      "query": "Set the mask."
+    },
+    {
+      "id": "lib/_utils_impl.py:deprecate_with_doc:265",
+      "query": "Deprecates a function and includes the deprecation in its docstring."
+    },
+    {
+      "id": "lib/_datasource.py:_isurl:299",
+      "query": "Test if path is a net location."
+    },
+    {
+      "id": "matlib.py:rand:232",
+      "query": "Return a matrix of random values with given shape."
+    },
+    {
+      "id": "_core/strings.py:ljust:723",
+      "query": "Return an array with the elements of a left-justified in a string of length width."
+    },
+    {
+      "id": "polynomial/laguerre.py:lagval3d:997",
+      "query": "Evaluate a 3-D Laguerre series at points (x, y, z)."
+    },
+    {
+      "id": "polynomial/legendre.py:legfromroots:269",
+      "query": "Generate a Legendre series with given roots."
+    },
+    {
+      "id": "lib/_iotools.py:_is_string_like:37",
+      "query": "Check whether obj behaves like a string."
+    },
+    {
+      "id": "_core/fromnumeric.py:repeat:463",
+      "query": "Repeat each element of an array after themselves"
+    },
+    {
+      "id": "ma/core.py:flatten_mask:1813",
+      "query": "Returns a completely flattened version of the mask, where nested fields are collapsed."
+    },
+    {
+      "id": "_core/numeric.py:roll:1186",
+      "query": "Roll array elements along a given axis."
+    },
+    {
+      "id": "lib/_histograms_impl.py:_hist_bin_scott:100",
+      "query": "Scott histogram bin estimator."
+    },
+    {
+      "id": "ma/testutils.py:assert_equal_records:97",
+      "query": "Asserts that two records are equal."
+    },
+    {
+      "id": "polynomial/chebyshev.py:chebder:874",
+      "query": "Differentiate a Chebyshev series."
+    },
+    {
+      "id": "testing/_private/utils.py:assert_almost_equal:468",
+      "query": "Raises an AssertionError if two items are not equal up to desired precision."
+    },
+    {
+      "id": "ma/mrecords.py:__setitem__:317",
+      "query": "Sets the given record to value."
+    },
+    {
+      "id": "lib/_shape_base_impl.py:expand_dims:512",
+      "query": "Expand the shape of an array."
+    },
+    {
+      "id": "_core/defchararray.py:endswith:799",
+      "query": "Returns a boolean array which is True where the string element in self ends with suffix, otherwise False."
+    },
+    {
+      "id": "ma/core.py:__float__:4552",
+      "query": "Convert to float."
+    },
+    {
+      "id": "testing/_private/utils.py:assert_:75",
+      "query": "Assert that works in release mode."
+    },
+    {
+      "id": "lib/recfunctions.py:get_fieldstructure:227",
+      "query": "Returns a dictionary with fields indexing lists of their parent fields."
+    },
+    {
+      "id": "_core/arrayprint.py:_object_format:428",
+      "query": "Object arrays containing lists should be printed unambiguously"
+    },
+    {
+      "id": "_core/_dtype.py:_unpack_field:52",
+      "query": "Helper function to normalize the items in dtype.fields."
+    },
+    {
+      "id": "lib/mixins.py:_binary_method:18",
+      "query": "Implement a forward binary method with a ufunc, e.g., __add__."
+    },
+    {
+      "id": "fft/_pocketfft.py:hfft:524",
+      "query": "Compute the FFT of a signal that has Hermitian symmetry, i.e., a real spectrum."
+    },
+    {
+      "id": "polynomial/laguerre.py:lagmulx:389",
+      "query": "Multiply a Laguerre series by x."
+    },
+    {
+      "id": "ma/testutils.py:fail_if_array_equal:234",
+      "query": "Raises an assertion error if two masked arrays are not equal elementwise."
+    },
+    {
+      "id": "matrixlib/defmatrix.py:_align:246",
+      "query": "A convenience function for operations that need to preserve axis orientation."
+    },
+    {
+      "id": "f2py/symbolic.py:fromstring:1271",
+      "query": "Create an expression from a string."
+    },
+    {
+      "id": "lib/_function_base_impl.py:_calculate_shapes:2243",
+      "query": "Helper for calculating broadcast shapes with core dimensions."
+    },
+    {
+      "id": "ma/core.py:tofile:6453",
+      "query": "Save a masked array to a file in binary format."
+    },
+    {
+      "id": "_core/einsumfunc.py:_flop_count:20",
+      "query": "Computes the number of FLOPS in the contraction."
+    },
+    {
+      "id": "lib/_function_base_impl.py:_update_dim_sizes:2178",
+      "query": "Incrementally check and update core dimension sizes for a single argument."
+    },
+    {
+      "id": "lib/_arraypad_impl.py:_get_stats:230",
+      "query": "Calculate statistic for the empty-padded array in given dimension."
+    },
+    {
+      "id": "polynomial/polyutils.py:_sub:568",
+      "query": "Helper function used to implement the <type>sub functions."
+    },
+    {
+      "id": "polynomial/chebyshev.py:chebpts1:1857",
+      "query": "Chebyshev points of the first kind."
+    },
+    {
+      "id": "polynomial/hermite_e.py:hermefromroots:258",
+      "query": "Generate a HermiteE series with given roots."
+    },
+    {
+      "id": "lib/_function_base_impl.py:delete:5273",
+      "query": "Return a new array with sub-arrays along an axis deleted."
+    },
+    {
+      "id": "lib/recfunctions.py:rename_fields:609",
+      "query": "Rename the fields from a flexible-datatype ndarray or recarray."
+    },
+    {
+      "id": "ma/core.py:ptp:6110",
+      "query": "Return (maximum - minimum) along the given dimension (i.e."
+    },
+    {
+      "id": "lib/_npyio_impl.py:savez_compressed:692",
+      "query": "Save several arrays into a single file in compressed .npz format."
+    },
+    {
+      "id": "_utils/_pep440.py:parse:117",
+      "query": "Parse the given version string and return either a :class:Version object or a :class:LegacyVersion object depending on if the given version is a valid PEP 440 version or a legacy version."
+    },
+    {
+      "id": "ctypeslib.py:contents:216",
+      "query": "Get an ndarray viewing the data pointed to by this pointer."
+    },
+    {
+      "id": "lib/recfunctions.py:unstructured_to_structured:1076",
+      "query": "Converts an n-D unstructured array into an (n-1)-D structured array."
+    },
+    {
+      "id": "_core/_exceptions.py:_size_to_string:131",
+      "query": "Convert a number of bytes into a binary size string"
+    },
+    {
+      "id": "f2py/crackfortran.py:analyzevars:2602",
+      "query": "Sets correct dimension information for each variable/parameter"
+    },
+    {
+      "id": "_core/numeric.py:identity:2197",
+      "query": "Return the identity array."
+    },
+    {
+      "id": "_core/arrayprint.py:array_repr:1629",
+      "query": "Return the string representation of an array."
+    },
+    {
+      "id": "_utils/_inspect.py:iscode:41",
+      "query": "Return true if the object is a code object."
+    },
+    {
+      "id": "_core/arrayprint.py:_get_format_function:496",
+      "query": "find the right formatting function for the dtype_"
+    },
+    {
+      "id": "_core/_dtype.py:_construction_repr:68",
+      "query": "Creates a string repr of the dtype, excluding the 'dtype()' part surrounding the object."
+    },
+    {
+      "id": "ma/core.py:asanyarray:8646",
+      "query": "Convert the input to a masked array, conserving subclasses."
+    },
+    {
+      "id": "ma/core.py:sort:5815",
+      "query": "Sort the array, in-place"
+    },
+    {
+      "id": "linalg/_linalg.py:_multi_svd_norm:2543",
+      "query": "Compute a function of the singular values of the 2-D matrices in x."
+    },
+    {
+      "id": "polynomial/chebyshev.py:_zseries_div:210",
+      "query": "Divide the first z-series by the second."
+    },
+    {
+      "id": "__init__.py:hugepage_setup:508",
+      "query": "We usually use madvise hugepages support, but on some old kernels it is slow and thus better avoided."
+    },
+    {
+      "id": "linalg/_linalg.py:svd:1640",
+      "query": "Singular Value Decomposition."
+    },
+    {
+      "id": "ma/core.py:right_shift:7508",
+      "query": "Shift the bits of an integer to the right."
+    },
+    {
+      "id": "lib/_nanfunctions_impl.py:nanmedian:1128",
+      "query": "Compute the median along the specified axis, while ignoring NaNs."
+    },
+    {
+      "id": "conftest.py:pytest_itemcollected:104",
+      "query": "Check FPU precision mode was not changed during test collection."
+    },
+    {
+      "id": "lib/_function_base_impl.py:_vectorize_call_with_signature:2614",
+      "query": "Vectorized call over positional arguments with a signature."
+    },
+    {
+      "id": "f2py/symbolic.py:tostring:276",
+      "query": "Return a string representation of Expr."
+    },
+    {
+      "id": "f2py/symbolic.py:as_string:989",
+      "query": "Return object as STRING expression (string literal constant)."
+    },
+    {
+      "id": "polynomial/_polybase.py:trim:733",
+      "query": "Remove trailing coefficients"
+    },
+    {
+      "id": "ma/core.py:left_shift:7460",
+      "query": "Shift the bits of an integer to the left."
+    },
+    {
+      "id": "ma/core.py:tobytes:6414",
+      "query": "Return the array data as a string containing the raw bytes in the array."
+    },
+    {
+      "id": "lib/format.py:write_array_header_2_0:483",
+      "query": "Write the header for an array using the 2.0 format."
+    },
+    {
+      "id": "ma/extras.py:compress_cols:1032",
+      "query": "Suppress whole columns of a 2-D array that contain masked values."
+    },
+    {
+      "id": "lib/_polynomial_impl.py:poly:35",
+      "query": "Find the coefficients of a polynomial with the given sequence of roots."
+    },
+    {
+      "id": "ma/extras.py:notmasked_contiguous:2089",
+      "query": "Find contiguous unmasked data in a masked array along the given axis."
+    },
+    {
+      "id": "ma/core.py:inner:8284",
+      "query": "Returns the inner product of a and b for arrays of floating point types."
+    },
+    {
+      "id": "lib/format.py:_read_bytes:971",
+      "query": "Read from file-like object until size bytes are read."
+    },
+    {
+      "id": "lib/_iotools.py:_dtypeortype:532",
+      "query": "Returns dtype for datetime64 and type of dtype otherwise."
+    },
+    {
+      "id": "_core/arrayprint.py:_make_options_dict:50",
+      "query": "Make a dictionary out of the non-None arguments, plus conversion of *legacy* and sanity checks."
+    },
+    {
+      "id": "ma/core.py:masked_outside:2214",
+      "query": "Mask an array outside a given interval."
+    },
+    {
+      "id": "polynomial/_polybase.py:has_samecoef:188",
+      "query": "Check if coefficients match."
+    },
+    {
+      "id": "lib/_scimath_impl.py:log2:388",
+      "query": "Compute the logarithm base 2 of x."
+    },
+    {
+      "id": "ma/core.py:make_mask_none:1695",
+      "query": "Return a boolean mask of the given shape, filled with False."
+    },
+    {
+      "id": "ma/core.py:tostring:6399",
+      "query": "A compatibility alias for tobytes, with exactly the same behavior."
+    },
+    {
+      "id": "ma/extras.py:compress_nd:879",
+      "query": "Suppress slices from multiple dimensions which contain masked values."
+    },
+    {
+      "id": "lib/_datasource.py:open:154",
+      "query": "Open path with mode and return the file object."
+    },
+    {
+      "id": "lib/_function_base_impl.py:iterable:340",
+      "query": "Check whether or not an object can be iterated over."
+    },
+    {
+      "id": "polynomial/legendre.py:legder:614",
+      "query": "Differentiate a Legendre series."
+    },
+    {
+      "id": "lib/_datasource.py:open:650",
+      "query": "Open and return file-like object prepending Repository base URL."
+    },
+    {
+      "id": "conftest.py:check_fpu_mode:124",
+      "query": "Check FPU precision mode was not changed during the test."
+    },
+    {
+      "id": "ma/core.py:nonzero:5089",
+      "query": "Return the indices of unmasked elements that are not zero."
+    },
+    {
+      "id": "ma/core.py:enabled:2466",
+      "query": "Is the use of the display value enabled?"
+    },
+    {
+      "id": "lib/_arraypad_impl.py:pad:546",
+      "query": "Pad an array."
+    },
+    {
+      "id": "polynomial/polynomial.py:polypow:427",
+      "query": "Raise a polynomial to a power."
+    },
+    {
+      "id": "_pytesttester.py:__call__:79",
+      "query": "Run tests for module using pytest."
+    },
+    {
+      "id": "matrixlib/defmatrix.py:var:487",
+      "query": "Returns the variance of the matrix elements, along the given axis."
+    },
+    {
+      "id": "lib/_utils_impl.py:_opt_info:685",
+      "query": "Returns a string containing the CPU features supported by the current build."
+    },
+    {
+      "id": "random/_examples/cffi/parse.py:parse_distributions_h:4",
+      "query": "Parse distributions.h located in inc_dir for CFFI, filling in the ffi.cdef"
+    },
+    {
+      "id": "lib/_arraysetops_impl.py:ediff1d:42",
+      "query": "The differences between consecutive elements of an array."
+    },
+    {
+      "id": "_core/defchararray.py:isspace:898",
+      "query": "Returns true for each element if there are only whitespace characters in the string and there is at least one character, false otherwise."
+    },
+    {
+      "id": "_core/function_base.py:linspace:26",
+      "query": "Return evenly spaced numbers over a specified interval."
+    },
+    {
+      "id": "polynomial/laguerre.py:lagfit:1289",
+      "query": "Least squares fit of Laguerre series to data."
+    },
+    {
+      "id": "_core/_exceptions.py:_display_as_base:17",
+      "query": "A decorator that makes an exception class look like its base."
+    },
+    {
+      "id": "_core/_internal.py:_as_parameter_:359",
+      "query": "Overrides the ctypes semi-magic method"
+    },
+    {
+      "id": "lib/recfunctions.py:rec_join:1670",
+      "query": "Join arrays r1 and r2 on keys."
+    },
+    {
+      "id": "lib/_stride_tricks_impl.py:_broadcast_shape:413",
+      "query": "Returns the shape of the arrays that would result from broadcasting the supplied arrays against each other."
+    },
+    {
+      "id": "fft/_pocketfft.py:ifft:214",
+      "query": "Compute the one-dimensional inverse discrete Fourier Transform."
+    },
+    {
+      "id": "matrixlib/defmatrix.py:max:617",
+      "query": "Return the maximum value along an axis."
+    },
+    {
+      "id": "ma/core.py:flat:3792",
+      "query": "Return a flat iterator, or set a flattened version of self to value."
+    },
+    {
+      "id": "ma/core.py:_recursive_or:2995",
+      "query": "do a|=b on each field of a, recursively"
+    },
+    {
+      "id": "ma/mrecords.py:fromarrays:495",
+      "query": "Creates a mrecarray from a (flat) list of masked arrays."
+    },
+    {
+      "id": "polynomial/polyutils.py:trimcoef:144",
+      "query": "Remove \"small\" \"trailing\" coefficients from a polynomial."
+    },
+    {
+      "id": "lib/recfunctions.py:join_by:1484",
+      "query": "Join arrays r1 and r2 on key key."
+    },
+    {
+      "id": "ma/core.py:argsort:5647",
+      "query": "Return an ndarray of indices that sort the array along the specified axis."
+    },
+    {
+      "id": "ma/extras.py:setxor1d:1388",
+      "query": "Set exclusive-or of 1-D arrays with unique elements."
+    },
+    {
+      "id": "polynomial/polynomial.py:polygrid2d:897",
+      "query": "Evaluate a 2-D polynomial on the Cartesian product of x and y."
+    },
+    {
+      "id": "ma/core.py:__getstate__:6530",
+      "query": "Return the internal state of the masked array, for pickling purposes."
+    },
+    {
+      "id": "lib/_utils_impl.py:safe_eval:576",
+      "query": "Protected string evaluation."
+    },
+    {
+      "id": "polynomial/polyutils.py:_pow:670",
+      "query": "Helper function used to implement the <type>pow functions."
+    },
+    {
+      "id": "lib/_arraypad_impl.py:_round_if_needed:18",
+      "query": "Rounds arr inplace if destination dtype is integer."
+    },
+    {
+      "id": "_core/numeric.py:zeros_like:65",
+      "query": "Return an array of zeros with the same shape and type as a given array."
+    },
+    {
+      "id": "lib/_utils_impl.py:_info:359",
+      "query": "Provide information about ndarray obj."
+    },
+    {
+      "id": "_core/arrayprint.py:_recursive_guard:537",
+      "query": "Like the python 3.2 reprlib.recursive_repr, but forwards *args and **kwargs"
+    },
+    {
+      "id": "_core/strings.py:decode:510",
+      "query": "Calls :meth:bytes.decode element-wise."
+    },
+    {
+      "id": "ma/core.py:__rmul__:4356",
+      "query": "Multiply other by self, and return a new masked array."
+    },
+    {
+      "id": "lib/_iotools.py:_delimited_splitter:197",
+      "query": "Chop off comments, strip, and split at delimiter."
+    },
+    {
+      "id": "ma/core.py:soften_mask:3648",
+      "query": "Force the mask to soft (default), allowing unmasking by assignment."
+    },
+    {
+      "id": "ma/core.py:allequal:8428",
+      "query": "Return True if all entries of a and b are equal, using fill_value as a truth value where either or both are masked."
+    },
+    {
+      "id": "lib/_shape_base_impl.py:tile:1205",
+      "query": "Construct an array by repeating A the number of times given by reps."
+    },
+    {
+      "id": "ma/core.py:_convolve_or_correlate:8322",
+      "query": "Helper function for ma.correlate and ma.convolve"
+    },
+    {
+      "id": "fft/_pocketfft.py:ihfft:627",
+      "query": "Compute the inverse FFT of a signal that has Hermitian symmetry."
+    },
+    {
+      "id": "polynomial/legendre.py:legroots:1411",
+      "query": "Compute the roots of a Legendre series."
+    },
+    {
+      "id": "linalg/_linalg.py:_multi_dot:3023",
+      "query": "Actually do the multiplication with the given order."
+    },
+    {
+      "id": "lib/_polynomial_impl.py:integ:1430",
+      "query": "Return an antiderivative (indefinite integral) of this polynomial."
+    },
+    {
+      "id": "lib/_nanfunctions_impl.py:nanargmin:512",
+      "query": "Return the indices of the minimum values in the specified axis ignoring NaNs."
+    },
+    {
+      "id": "lib/_arraysetops_impl.py:unique:146",
+      "query": "Find the unique elements of an array."
+    },
+    {
+      "id": "_core/einsumfunc.py:_update_other_results:285",
+      "query": "Update the positions and provisional input_sets of results based on performing the contraction result best."
+    },
+    {
+      "id": "ma/extras.py:compress_rowcols:937",
+      "query": "Suppress the rows and/or columns of a 2-D array that contain masked values."
+    },
+    {
+      "id": "polynomial/chebyshev.py:chebval3d:1261",
+      "query": "Evaluate a 3-D Chebyshev series at points (x, y, z)."
+    },
+    {
+      "id": "lib/_twodim_base_impl.py:fliplr:50",
+      "query": "Reverse the order of elements along axis 1 (left/right)."
+    },
+    {
+      "id": "_core/shape_base.py:atleast_3d:140",
+      "query": "View inputs as arrays with at least three dimensions."
+    },
+    {
+      "id": "f2py/symbolic.py:as_apply:1009",
+      "query": "Return object as APPLY expression (function call, constructor, etc.)"
+    },
+    {
+      "id": "ma/extras.py:setdiff1d:1526",
+      "query": "Set difference of 1D arrays with unique elements."
+    },
+    {
+      "id": "_utils/_inspect.py:isfunction:26",
+      "query": "Return true if the object is a user-defined function."
+    },
+    {
+      "id": "_core/getlimits.py:_get_machar:312",
+      "query": "Get MachAr instance or MachAr-like instance"
+    },
+    {
+      "id": "lib/_twodim_base_impl.py:tril_indices:895",
+      "query": "Return the indices for the lower-triangle of an (n, m) array."
+    },
+    {
+      "id": "ma/core.py:__mul__:4350",
+      "query": "Multiply self by other, and return a new masked array."
+    },
+    {
+      "id": "_core/defchararray.py:lstrip:972",
+      "query": "For each element in self, return a copy with the leading characters removed."
+    },
+    {
+      "id": "polynomial/laguerre.py:lagroots:1469",
+      "query": "Compute the roots of a Laguerre series."
+    },
+    {
+      "id": "_core/_ufunc_config.py:geterrcall:308",
+      "query": "Return the current callback function used on floating-point errors."
+    },
+    {
+      "id": "lib/_type_check_impl.py:isreal:214",
+      "query": "Returns a bool array, where True if input element is real."
+    },
+    {
+      "id": "lib/_scimath_impl.py:_tocomplex:33",
+      "query": "Convert its input arr to a complex array."
+    },
+    {
+      "id": "lib/_histograms_impl.py:histogram_bin_edges:478",
+      "query": "Function to calculate only the edges of the bins used by the histogram function."
+    },
+    {
+      "id": "lib/_datasource.py:_check_mode:45",
+      "query": "Check mode and that encoding and newline are compatible."
+    },
+    {
+      "id": "ma/testutils.py:fail_if_equal:151",
+      "query": "Raises an assertion error if two items are equal."
+    },
+    {
+      "id": "lib/recfunctions.py:_fix_output:328",
+      "query": "Private function: return a recarray, a ndarray, a MaskedArray or a MaskedRecords depending on the input parameters"
+    },
+    {
+      "id": "polynomial/chebyshev.py:chebdiv:749",
+      "query": "Divide one Chebyshev series by another."
+    },
+    {
+      "id": "_core/defchararray.py:upper:1164",
+      "query": "Return an array with the elements of self converted to uppercase."
+    },
+    {
+      "id": "ma/core.py:_shrink_mask:1594",
+      "query": "Shrink a mask to nomask if possible"
+    },
+    {
+      "id": "ma/core.py:transpose:7643",
+      "query": "Permute the dimensions of an array."
+    },
+    {
+      "id": "f2py/cfuncs.py:errmess:20",
+      "query": "Write an error message to stderr."
+    },
+    {
+      "id": "f2py/symbolic.py:as_deref:1029",
+      "query": "Return object as dereferencing expression."
+    },
+    {
+      "id": "compat/py3k.py:is_pathlib_path:83",
+      "query": "Check whether obj is a pathlib.Path object."
+    },
+    {
+      "id": "_core/_internal.py:_getfield_is_safe:506",
+      "query": "Checks safety of getfield for object arrays."
+    },
+    {
+      "id": "lib/_type_check_impl.py:iscomplexobj:271",
+      "query": "Check for a complex type or an array of complex numbers."
+    },
+    {
+      "id": "polynomial/_polybase.py:has_sametype:241",
+      "query": "Check if types match."
+    },
+    {
+      "id": "ma/testutils.py:assert_array_less:273",
+      "query": "Checks that x is smaller than y elementwise."
+    },
+    {
+      "id": "ma/core.py:masked_greater:2005",
+      "query": "Mask an array where greater than a given value."
+    },
+    {
+      "id": "polynomial/hermite_e.py:hermeweight:1574",
+      "query": "Weight function of the Hermite_e polynomials."
+    },
+    {
+      "id": "ma/core.py:min:5906",
+      "query": "Return the minimum along a given axis."
+    },
+    {
+      "id": "lib/_shape_base_impl.py:apply_over_axes:420",
+      "query": "Apply a function repeatedly over multiple axes."
+    },
+    {
+      "id": "_core/defchararray.py:asarray:1357",
+      "query": "Convert the input to a ~numpy.char.chararray, copying the data only if necessary."
+    },
+    {
+      "id": "_core/fromnumeric.py:partition:759",
+      "query": "Return a partitioned copy of an array."
+    },
+    {
+      "id": "ma/core.py:fill_value:3802",
+      "query": "The filling value of the masked array is a scalar."
+    },
+    {
+      "id": "ma/mrecords.py:__repr__:340",
+      "query": "Calculates the repr representation."
+    },
+    {
+      "id": "ma/extras.py:issequence:40",
+      "query": "Is seq a sequence (ndarray, list or tuple)?"
+    },
+    {
+      "id": "ma/core.py:__ne__:4290",
+      "query": "Check whether other does not equal self elementwise."
+    },
+    {
+      "id": "ma/core.py:_arraymethod:2611",
+      "query": "Return a class method wrapper around a basic array method."
+    },
+    {
+      "id": "lib/_iotools.py:_getdtype:522",
+      "query": "Returns the dtype of the input variable."
+    },
+    {
+      "id": "lib/_shape_base_impl.py:array_split:743",
+      "query": "Split an array into multiple sub-arrays."
+    },
+    {
+      "id": "lib/_npyio_impl.py:genfromtxt:1749",
+      "query": "Load data from a text file, with missing values handled as specified."
+    },
+    {
+      "id": "lib/_index_tricks_impl.py:ndincr:701",
+      "query": "Increment the multi-dimensional index by one."
+    },
+    {
+      "id": "_core/defchararray.py:isupper:923",
+      "query": "Returns true for each element if all cased characters in the string are uppercase and there is at least one character, false otherwise."
+    },
+    {
+      "id": "lib/_function_base_impl.py:trapezoid:4960",
+      "query": "Integrate along the given axis using the composite trapezoidal rule."
+    },
+    {
+      "id": "ma/core.py:masked_invalid:2397",
+      "query": "Mask an array where invalid values occur (NaNs or infs)."
+    },
+    {
+      "id": "lib/_function_base_impl.py:place:2048",
+      "query": "Change elements of an array based on conditional and input values."
+    },
+    {
+      "id": "lib/_function_base_impl.py:_create_arrays:2249",
+      "query": "Helper for creating output arrays in vectorize."
+    },
+    {
+      "id": "lib/_utils_impl.py:__call__:135",
+      "query": "Decorator call. Refer to decorate."
+    },
+    {
+      "id": "ma/core.py:doc_note:113",
+      "query": "Adds a Notes section to an existing docstring."
+    },
+    {
+      "id": "lib/_index_tricks_impl.py:__next__:625",
+      "query": "Standard iterator method, returns the index tuple and array value."
+    },
+    {
+      "id": "_core/_ufunc_config.py:getbufsize:198",
+      "query": "Return the size of the buffer used in ufuncs."
+    },
+    {
+      "id": "matrixlib/defmatrix.py:squeeze:329",
+      "query": "Return a possibly reshaped matrix."
+    },
+    {
+      "id": "polynomial/polynomial.py:polyfromroots:152",
+      "query": "Generate a monic polynomial with given roots."
+    },
+    {
+      "id": "linalg/_linalg.py:eigh:1486",
+      "query": "Return the eigenvalues and eigenvectors of a complex Hermitian (conjugate symmetric) or a real symmetric matrix."
+    },
+    {
+      "id": "lib/_function_base_impl.py:flip:249",
+      "query": "Reverse the order of elements in an array along the given axis."
+    },
+    {
+      "id": "polynomial/chebyshev.py:cheb2poly:397",
+      "query": "Convert a Chebyshev series to a polynomial."
+    },
+    {
+      "id": "lib/_function_base_impl.py:meshgrid:5118",
+      "query": "Return a tuple of coordinate matrices from coordinate vectors."
+    },
+    {
+      "id": "polynomial/_polybase.py:truncate:756",
+      "query": "Truncate series to length size."
+    },
+    {
+      "id": "ma/core.py:flatten_sequence:2583",
+      "query": "Flattens a compound of nested iterables."
+    },
+    {
+      "id": "_core/_asarray.py:require:29",
+      "query": "Return an ndarray of the provided type that satisfies requirements."
+    },
+    {
+      "id": "lib/_index_tricks_impl.py:__next__:717",
+      "query": "Standard iterator method, updates the index and returns the index tuple."
+    },
+    {
+      "id": "_core/arrayprint.py:_array_str_implementation:1685",
+      "query": "Internal version of array_str() that allows overriding array2string."
+    },
+    {
+      "id": "_core/numeric.py:binary_repr:2015",
+      "query": "Return the binary representation of the input number as a string."
+    },
+    {
+      "id": "lib/_polynomial_impl.py:coeffs:1192",
+      "query": "The polynomial coefficients"
+    },
+    {
+      "id": "_core/numeric.py:full:292",
+      "query": "Return a new array of given shape and type, filled with fill_value."
+    },
+    {
+      "id": "lib/_datasource.py:_cache:314",
+      "query": "Cache the file specified by path."
+    },
+    {
+      "id": "ma/core.py:reshape:7682",
+      "query": "Returns an array containing the same data with a new shape."
+    },
+    {
+      "id": "matrixlib/defmatrix.py:I:799",
+      "query": "Returns the (multiplicative) inverse of invertible self."
+    },
+    {
+      "id": "ma/core.py:compress:3983",
+      "query": "Return a where condition is True."
+    },
+    {
+      "id": "_core/numerictypes.py:issubclass_:290",
+      "query": "Determine if a class is a subclass of a second class."
+    },
+    {
+      "id": "_core/numeric.py:array_equal:2476",
+      "query": "True if two arrays have the same shape and elements, False otherwise."
+    },
+    {
+      "id": "lib/_function_base_impl.py:average:416",
+      "query": "Compute the weighted average along the specified axis."
+    },
+    {
+      "id": "_core/shape_base.py:_block_format_index:550",
+      "query": "Convert a list of indices [0, 1, 2] into \"arrays[0][1][2]\"."
+    },
+    {
+      "id": "_typing/_nested_sequence.py:__contains__:71",
+      "query": "Implement x in self."
+    },
+    {
+      "id": "f2py/symbolic.py:as_numer_denom:1116",
+      "query": "Return expression as numer-denom pair."
+    },
+    {
+      "id": "testing/_private/utils.py:_gen_alignment_data:2006",
+      "query": "generator producing data with different alignment and offsets to test simd vectorization"
+    },
+    {
+      "id": "fft/_pocketfft.py:rfft2:1388",
+      "query": "Compute the 2-dimensional FFT of a real array."
+    },
+    {
+      "id": "lib/_twodim_base_impl.py:flipud:106",
+      "query": "Reverse the order of elements along axis 0 (up/down)."
+    },
+    {
+      "id": "lib/_function_base_impl.py:digitize:5719",
+      "query": "Return the indices of the bins to which each value in input array belongs."
+    },
+    {
+      "id": "lib/_nanfunctions_impl.py:_divide_by_count:204",
+      "query": "Compute a/b ignoring invalid results."
+    },
+    {
+      "id": "lib/recfunctions.py:require_fields:1275",
+      "query": "Casts a structured array to a new dtype using assignment by field-name."
+    },
+    {
+      "id": "_core/strings.py:upper:1036",
+      "query": "Return an array with the elements converted to uppercase."
+    },
+    {
+      "id": "ma/testutils.py:assert_array_compare:199",
+      "query": "Asserts that comparison between two masked arrays is satisfied."
+    },
+    {
+      "id": "_core/strings.py:mod:197",
+      "query": "Return (a % i), that is pre-Python 2.6 string formatting (interpolation), element-wise for a pair of array_likes of str or unicode."
+    },
+    {
+      "id": "_core/fromnumeric.py:shape:2119",
+      "query": "Return the shape of an array."
+    },
+    {
+      "id": "random/_pickle.py:__bit_generator_ctor:18",
+      "query": "Pickling helper function that returns a bit generator object"
+    },
+    {
+      "id": "ma/core.py:__eq__:4277",
+      "query": "Check whether other equals self elementwise."
+    },
+    {
+      "id": "_core/shape_base.py:atleast_1d:22",
+      "query": "Convert inputs to arrays with at least one dimension."
+    },
+    {
+      "id": "testing/_private/utils.py:assert_allclose:1575",
+      "query": "Raises an AssertionError if two objects are not equal up to desired tolerance."
+    },
+    {
+      "id": "lib/_polynomial_impl.py:polyadd:787",
+      "query": "Find the sum of two polynomials."
+    },
+    {
+      "id": "lib/_twodim_base_impl.py:tril_indices_from:984",
+      "query": "Return the indices for the lower-triangle of arr."
+    },
+    {
+      "id": "_core/function_base.py:add_newdoc:487",
+      "query": "Add documentation to an existing object, typically one defined in C"
+    },
+    {
+      "id": "_core/defchararray.py:isalpha:860",
+      "query": "Returns true for each element if all characters in the string are alphabetic and there is at least one character, false otherwise."
+    },
+    {
+      "id": "lib/_index_tricks_impl.py:fill_diagonal:816",
+      "query": "Fill the main diagonal of the given array of any dimensionality."
+    },
+    {
+      "id": "polynomial/hermite.py:hermroots:1487",
+      "query": "Compute the roots of a Hermite series."
+    },
+    {
+      "id": "_core/defchararray.py:array:1214",
+      "query": "Create a ~numpy.char.chararray."
+    },
+    {
+      "id": "lib/_type_check_impl.py:real:85",
+      "query": "Return the real part of the complex argument."
+    },
+    {
+      "id": "f2py/crackfortran.py:updatevars:1687",
+      "query": "Returns last_name, the variable name without special chars, parenthesis or dimension specifiers."
+    },
+    {
+      "id": "ma/core.py:count:4633",
+      "query": "Count the non-masked elements of the array along the given axis."
+    },
+    {
+      "id": "polynomial/laguerre.py:lagfromroots:253",
+      "query": "Generate a Laguerre series with given roots."
+    },
+    {
+      "id": "f2py/f2py2e.py:run_main:426",
+      "query": "Equivalent to running::"
+    },
+    {
+      "id": "lib/_arraypad_impl.py:_get_edges:154",
+      "query": "Retrieve edge values from empty-padded array in given dimension."
+    },
+    {
+      "id": "_core/defchararray.py:title:1137",
+      "query": "For each element in self, return a titlecased version of the string: words start with uppercase characters, all remaining cased characters are lowercase."
+    },
+    {
+      "id": "lib/_function_base_impl.py:_parse_input_dimensions:2212",
+      "query": "Parse broadcast and core dimensions for vectorize with a signature."
+    },
+    {
+      "id": "_core/fromnumeric.py:reshape:212",
+      "query": "Gives a new shape to an array without changing its data."
+    },
+    {
+      "id": "ma/core.py:_flatmask:1846",
+      "query": "Flatten the mask and returns a (maybe nested) sequence of booleans."
+    },
+    {
+      "id": "lib/_scimath_impl.py:_fix_real_lt_zero:97",
+      "query": "Convert x to complex if it has real, negative components."
+    },
+    {
+      "id": "lib/_datasource.py:_iszip:262",
+      "query": "Test if the filename is a zip file by looking at the file extension."
+    },
+    {
+      "id": "_core/fromnumeric.py:size:3567",
+      "query": "Return the number of elements along a given axis."
+    },
+    {
+      "id": "fft/_pocketfft.py:rfftn:1261",
+      "query": "Compute the N-dimensional discrete Fourier Transform for real input."
+    },
+    {
+      "id": "_core/_dtype_ctypes.py:dtype_from_ctypes_type:103",
+      "query": "Construct a dtype object from a ctypes type"
+    },
+    {
+      "id": "polynomial/chebyshev.py:chebgrid3d:1306",
+      "query": "Evaluate a 3-D Chebyshev series on the Cartesian product of x, y, and z."
+    },
+    {
+      "id": "polynomial/polynomial.py:polyline:114",
+      "query": "Returns an array representing a linear polynomial."
+    },
+    {
+      "id": "f2py/_src_pyf.py:unique_key:112",
+      "query": "Obtain a unique key given a dictionary."
+    },
+    {
+      "id": "ma/extras.py:mask_rowcols:1073",
+      "query": "Mask rows and/or columns of a 2D array that contain masked values."
+    },
+    {
+      "id": "linalg/_linalg.py:det:2332",
+      "query": "Compute the determinant of an array."
+    },
+    {
+      "id": "lib/recfunctions.py:repack_fields:771",
+      "query": "Re-pack the fields of a structured array or dtype in memory."
+    },
+    {
+      "id": "_core/_internal.py:get_as_parameter:396",
+      "query": "Deprecated getter for the _ctypes._as_parameter_ property."
+    },
+    {
+      "id": "_typing/_nested_sequence.py:index:87",
+      "query": "Return the first index of value."
+    },
+    {
+      "id": "testing/_private/utils.py:assert_array_less:1142",
+      "query": "Raises an AssertionError if two array_like objects are not ordered by less than."
+    },
+    {
+      "id": "ma/extras.py:mask_rows:1162",
+      "query": "Mask rows of a 2D array that contain masked values."
+    },
+    {
+      "id": "_core/defchararray.py:decode:777",
+      "query": "Calls bytes.decode element-wise."
+    },
+    {
+      "id": "testing/_private/utils.py:assert_equal:217",
+      "query": "Raises an AssertionError if two objects are not equal."
+    },
+    {
+      "id": "ma/core.py:std:5586",
+      "query": "Returns the standard deviation of the array elements along given axis."
+    },
+    {
+      "id": "lib/recfunctions.py:rec_drop_fields:597",
+      "query": "Returns a new numpy.recarray with fields in drop_names dropped."
+    },
+    {
+      "id": "polynomial/legendre.py:legmulx:410",
+      "query": "Multiply a Legendre series by x."
+    },
+    {
+      "id": "_core/arrayprint.py:set_printoptions:114",
+      "query": "Set printing options."
+    },
+    {
+      "id": "_core/_internal.py:strides_as:307",
+      "query": "Return the strides tuple as an array of some other c-types type."
+    },
+    {
+      "id": "polynomial/legendre.py:legval3d:1003",
+      "query": "Evaluate a 3-D Legendre series at points (x, y, z)."
+    },
+    {
+      "id": "fft/_pocketfft.py:irfftn:1468",
+      "query": "Computes the inverse of rfftn."
+    },
+    {
+      "id": "ma/mrecords.py:__setattr__:229",
+      "query": "Sets the attribute attr to the value val."
+    },
+    {
+      "id": "fft/_helper.py:fftshift:20",
+      "query": "Shift the zero-frequency component to the center of the spectrum."
+    },
+    {
+      "id": "ma/core.py:__init__:2444",
+      "query": "Create the masked_print_option object."
+    },
+    {
+      "id": "_core/numerictypes.py:_scalar_type_key:590",
+      "query": "A key function for sorted."
+    },
+    {
+      "id": "lib/_twodim_base_impl.py:mask_indices:826",
+      "query": "Return the indices to access (n, n) arrays, given a masking function."
+    },
+    {
+      "id": "lib/_polynomial_impl.py:polyfit:450",
+      "query": "Least squares polynomial fit."
+    },
+    {
+      "id": "lib/_function_base_impl.py:percentile:4068",
+      "query": "Compute the q-th percentile of the data along the specified axis."
+    },
+    {
+      "id": "_core/einsumfunc.py:_parse_einsum_input:552",
+      "query": "A reproduction of einsum c side einsum parsing in python."
+    },
+    {
+      "id": "ma/mrecords.py:harden_mask:393",
+      "query": "Forces the mask to hard."
+    },
+    {
+      "id": "fft/_pocketfft.py:fft2:1014",
+      "query": "Compute the 2-dimensional discrete Fourier Transform."
+    },
+    {
+      "id": "f2py/__init__.py:get_include:25",
+      "query": "Return the directory that contains the fortranobject.c and .h files."
+    },
+    {
+      "id": "_core/numeric.py:isclose:2338",
+      "query": "Returns a boolean array where two arrays are element-wise equal within a tolerance."
+    },
+    {
+      "id": "ma/core.py:fix_invalid:768",
+      "query": "Return input with invalid data masked and replaced by a fill value."
+    },
+    {
+      "id": "ma/testutils.py:assert_almost_equal:180",
+      "query": "Asserts that two items are almost equal."
+    },
+    {
+      "id": "linalg/_linalg.py:tensorinv:420",
+      "query": "Compute the 'inverse' of an N-dimensional array."
+    },
+    {
+      "id": "typing/mypy_plugin.py:_hook:122",
+      "query": "Replace a type-alias with a concrete NBitBase subclass."
+    },
+    {
+      "id": "_core/function_base.py:geomspace:311",
+      "query": "Return numbers spaced evenly on a log scale (a geometric progression)."
+    },
+    {
+      "id": "ma/core.py:__sub__:4334",
+      "query": "Subtract other from self, and return a new masked array."
+    },
+    {
+      "id": "_core/defchararray.py:__mod__:706",
+      "query": "Return (self % i), that is pre-Python 2.6 string formatting (interpolation), element-wise for a pair of array_likes of bytes_ or str_."
+    },
+    {
+      "id": "ma/extras.py:clump_unmasked:2196",
+      "query": "Return list of slices corresponding to the unmasked clumps of a 1-D array."
+    },
+    {
+      "id": "f2py/symbolic.py:as_term_coeff:1095",
+      "query": "Return expression as term-coefficient pair."
+    },
+    {
+      "id": "f2py/crackfortran.py:is_free_format:331",
+      "query": "Check if file is in free format Fortran."
+    },
+    {
+      "id": "_utils/_pep440.py:_parse_local_version:426",
+      "query": "Takes a string like abc.1.twelve and turns it into (\"abc\", 1, \"twelve\")."
+    },
+    {
+      "id": "_core/_internal.py:get_strides:387",
+      "query": "Deprecated getter for the _ctypes.strides property."
+    },
+    {
+      "id": "lib/_index_tricks_impl.py:diag_indices:948",
+      "query": "Return the indices to access the main diagonal of an array."
+    },
+    {
+      "id": "_core/numeric.py:moveaxis:1449",
+      "query": "Move axes of an array to new positions."
+    },
+    {
+      "id": "_core/_internal.py:strides:348",
+      "query": "(c_intp*self.ndim): A ctypes array of length self.ndim where the basetype is the same as for the shape attribute."
+    },
+    {
+      "id": "polynomial/polynomial.py:polymul:331",
+      "query": "Multiply one polynomial by another."
+    },
+    {
+      "id": "linalg/_linalg.py:slogdet:2247",
+      "query": "Compute the sign and (natural) logarithm of the determinant of an array."
+    },
+    {
+      "id": "lib/_nanfunctions_impl.py:_replace_nan:70",
+      "query": "If a is of inexact type, make a copy of a, replace NaNs with the val value, and return the copy together with a boolean mask marking the locations where NaNs were present."
+    },
+    {
+      "id": "linalg/_linalg.py:tensorsolve:238",
+      "query": "Solve the tensor equation a x = b for x."
+    },
+    {
+      "id": "lib/_iotools.py:_getsubdtype:527",
+      "query": "Returns the type of the dtype of the input variable."
+    },
+    {
+      "id": "polynomial/hermite.py:hermweight:1662",
+      "query": "Weight function of the Hermite polynomials."
+    },
+    {
+      "id": "lib/_polynomial_impl.py:polymul:912",
+      "query": "Find the product of two polynomials."
+    },
+    {
+      "id": "_core/shape_base.py:unstack:474",
+      "query": "Split an array into a sequence of arrays along the given axis."
+    },
+    {
+      "id": "lib/_shape_base_impl.py:get_array_wrap:1057",
+      "query": "Find the wrapper for the array with the highest priority."
+    },
+    {
+      "id": "polynomial/chebyshev.py:_zseries_mul:183",
+      "query": "Multiply two z-series."
+    },
+    {
+      "id": "polynomial/chebyshev.py:chebmul:700",
+      "query": "Multiply one Chebyshev series by another."
+    },
+    {
+      "id": "lib/_histograms_impl.py:_hist_bin_sqrt:32",
+      "query": "Square root histogram bin estimator."
+    },
+    {
+      "id": "ma/core.py:_get_data:3771",
+      "query": "Returns the underlying data, as a view of the masked array."
+    },
+    {
+      "id": "lib/_function_base_impl.py:i0:3555",
+      "query": "Modified Bessel function of the first kind, order 0."
+    },
+    {
+      "id": "testing/_private/utils.py:assert_no_warnings:1972",
+      "query": "Fail if the given callable produces any warnings."
+    },
+    {
+      "id": "ma/extras.py:_covhelper:1560",
+      "query": "Private function for the computation of covariance and correlation coefficients."
+    },
+    {
+      "id": "_core/fromnumeric.py:around:3714",
+      "query": "Round an array to the given number of decimals."
+    },
+    {
+      "id": "ma/extras.py:masked_all:102",
+      "query": "Empty masked array with all elements masked."
+    },
+    {
+      "id": "matrixlib/defmatrix.py:_collapse:259",
+      "query": "A convenience function for operations that want to collapse to a scalar like _align, but are using keepdims=True"
+    },
+    {
+      "id": "polynomial/laguerre.py:lagweight:1600",
+      "query": "Weight function of the Laguerre polynomials."
+    },
+    {
+      "id": "_core/fromnumeric.py:compress:2172",
+      "query": "Return selected slices of an array along given axis."
+    },
+    {
+      "id": "polynomial/chebyshev.py:_zseries_der:277",
+      "query": "Differentiate a z-series."
+    },
+    {
+      "id": "ma/core.py:masked_values:2324",
+      "query": "Mask using floating point equality."
+    },
+    {
+      "id": "_array_api_info.py:default_dtypes:134",
+      "query": "The default data types used for new NumPy arrays."
+    },
+    {
+      "id": "lib/_shape_base_impl.py:column_stack:622",
+      "query": "Stack 1-D arrays as columns into a 2-D array."
+    },
+    {
+      "id": "_core/defchararray.py:lower:960",
+      "query": "Return an array with the elements of self converted to lowercase."
+    },
+    {
+      "id": "_core/multiarray.py:packbits:1195",
+      "query": "packbits(a, /, axis=None, bitorder='big')"
+    },
+    {
+      "id": "_core/einsumfunc.py:einsum_path:743",
+      "query": "einsum_path(subscripts, *operands, optimize='greedy')"
+    },
+    {
+      "id": "lib/_utils_impl.py:show_runtime:19",
+      "query": "Print information about various resources in the system including available intrinsic support and BLAS/LAPACK library in use"
+    },
+    {
+      "id": "_core/defchararray.py:strip:1113",
+      "query": "For each element in self, return a copy with the leading and trailing characters removed."
+    },
+    {
+      "id": "lib/_npyio_impl.py:_preprocess_comments:849",
+      "query": "Generator that consumes a line iterated iterable and strips out the multiple (or multi-character) comments from lines."
+    },
+    {
+      "id": "_core/fromnumeric.py:ptp:2963",
+      "query": "Range of values (maximum - minimum) along an axis."
+    },
+    {
+      "id": "matrixlib/defmatrix.py:argmin:726",
+      "query": "Indexes of the minimum values along an axis."
+    },
+    {
+      "id": "ma/core.py:__getitem__:3293",
+      "query": "x.__getitem__(y) <==> x[y]"
+    },
+    {
+      "id": "ctypeslib.py:_dummy:65",
+      "query": "Dummy object that raises an ImportError if ctypes is not available."
+    },
+    {
+      "id": "f2py/symbolic.py:process:1317",
+      "query": "Parse string within the given context."
+    },
+    {
+      "id": "lib/_scimath_impl.py:sqrt:188",
+      "query": "Compute the square root of x."
+    },
+    {
+      "id": "linalg/_linalg.py:qr:929",
+      "query": "Compute the qr factorization of a matrix."
+    },
+    {
+      "id": "ma/extras.py:ndenumerate:1857",
+      "query": "Multidimensional index iterator."
+    },
+    {
+      "id": "fft/_pocketfft.py:ifftn:882",
+      "query": "Compute the N-dimensional inverse discrete Fourier Transform."
+    },
+    {
+      "id": "ma/core.py:baseclass:3767",
+      "query": "Class of the underlying data (read-only)."
+    },
+    {
+      "id": "polynomial/polyutils.py:mapparms:241",
+      "query": "Linear map parameters between domains."
+    },
+    {
+      "id": "_core/strings.py:replace:1232",
+      "query": "For each element in a, return a copy of the string with occurrences of substring old replaced by new."
+    },
+    {
+      "id": "lib/_function_base_impl.py:sort_complex:1809",
+      "query": "Sort a complex array using the real part first, then the imaginary part."
+    },
+    {
+      "id": "ma/core.py:sum:5238",
+      "query": "Return the sum of the array elements over the given axis."
+    },
+    {
+      "id": "_core/defchararray.py:startswith:1101",
+      "query": "Returns a boolean array which is True where the string element in self starts with prefix, otherwise False."
+    },
+    {
+      "id": "f2py/symbolic.py:linear_solve:774",
+      "query": "Return a, b such that a * symbol + b == self."
+    },
+    {
+      "id": "lib/_utils_impl.py:deprecate:200",
+      "query": "Issues a DeprecationWarning, adds warning to old_name's docstring, rebinds old_name.__name__ and returns the new function object."
+    },
+    {
+      "id": "linalg/_linalg.py:diagonal:3043",
+      "query": "Returns specified diagonals of a matrix (or a stack of matrices) x."
+    },
+    {
+      "id": "_core/fromnumeric.py:sort:970",
+      "query": "Return a sorted copy of an array."
+    },
+    {
+      "id": "ma/core.py:_update_from:3024",
+      "query": "Copies some attributes of obj to self."
+    },
+    {
+      "id": "lib/_polynomial_impl.py:polydiv:980",
+      "query": "Returns the quotient and remainder of polynomial division."
+    },
+    {
+      "id": "_core/records.py:fromrecords:667",
+      "query": "Create a recarray from a list of records in text form."
+    },
+    {
+      "id": "lib/_nanfunctions_impl.py:nanquantile:1420",
+      "query": "Compute the qth quantile of the data along the specified axis, while ignoring nan values."
+    },
+    {
+      "id": "lib/_type_check_impl.py:typename:575",
+      "query": "Return a description for the given data type code."
+    },
+    {
+      "id": "ma/mrecords.py:__str__:326",
+      "query": "Calculates the string representation."
+    },
+    {
+      "id": "lib/_stride_tricks_impl.py:sliding_window_view:122",
+      "query": "Create a sliding window view into the array with the given window shape."
+    },
+    {
+      "id": "fft/_pocketfft.py:fftn:750",
+      "query": "Compute the N-dimensional discrete Fourier Transform."
+    },
+    {
+      "id": "polynomial/laguerre.py:lagadd:309",
+      "query": "Add one Laguerre series to another."
+    },
+    {
+      "id": "_core/multiarray.py:can_cast:581",
+      "query": "can_cast(from_, to, casting='safe')"
+    },
+    {
+      "id": "ma/mrecords.py:view:353",
+      "query": "Returns a view of the mrecarray."
+    },
+    {
+      "id": "testing/_private/extbuild.py:build:216",
+      "query": "use meson to build"
+    },
+    {
+      "id": "ma/core.py:sort:7266",
+      "query": "Return a sorted copy of the masked array."
+    },
+    {
+      "id": "_core/multiarray.py:is_busday:1453",
+      "query": "is_busday( dates, weekmask='1111100', holidays=None, busdaycal=None, out=None )"
+    },
+    {
+      "id": "compat/py3k.py:npy_load_module:116",
+      "query": "Load a module."
+    },
+    {
+      "id": "polynomial/legendre.py:legadd:324",
+      "query": "Add one Legendre series to another."
+    },
+    {
+      "id": "ma/core.py:__radd__:4325",
+      "query": "Add other to self, and return a new masked array."
+    },
+    {
+      "id": "matlib.py:empty:24",
+      "query": "Return a new matrix of given shape and type, without initializing entries."
+    },
+    {
+      "id": "f2py/symbolic.py:as_factors:1074",
+      "query": "Return expression as FACTORS expression."
+    },
+    {
+      "id": "_core/numeric.py:indices:1746",
+      "query": "Return an array representing the indices of a grid."
+    },
+    {
+      "id": "_core/einsumfunc.py:_greedy_path:327",
+      "query": "Finds the path by contracting the best pair until the input list is exhausted."
+    },
+    {
+      "id": "lib/format.py:header_data_from_array_1_0:359",
+      "query": "Get the dictionary of header metadata from a numpy.ndarray."
+    },
+    {
+      "id": "testing/_private/utils.py:_parse_size:2615",
+      "query": "Convert memory size strings ('12 GB' etc.) to float"
+    },
+    {
+      "id": "ma/core.py:imag:4578",
+      "query": "The imaginary part of the masked array."
+    },
+    {
+      "id": "ma/core.py:__iter__:6664",
+      "query": "Defines an iterator for mvoid"
+    },
+    {
+      "id": "lib/_nanfunctions_impl.py:nanprod:738",
+      "query": "Return the product of array elements over a given axis treating Not a Numbers (NaNs) as ones."
+    },
+    {
+      "id": "_core/shape_base.py:block:785",
+      "query": "Assemble an nd-array from nested lists of blocks."
+    },
+    {
+      "id": "f2py/symbolic.py:substitute:585",
+      "query": "Recursively substitute symbols with values in symbols map."
+    },
+    {
+      "id": "polynomial/hermite_e.py:hermeroots:1405",
+      "query": "Compute the roots of a HermiteE series."
+    },
+    {
+      "id": "_core/shape_base.py:hstack:296",
+      "query": "Stack arrays in sequence horizontally (column wise)."
+    },
+    {
+      "id": "polynomial/hermite_e.py:hermeder:596",
+      "query": "Differentiate a Hermite_e series."
+    },
+    {
+      "id": "lib/_nanfunctions_impl.py:_nanmedian_small:1102",
+      "query": "sort + indexing median, faster for small medians along multiple dimensions due to the high overhead of apply_along_axis"
+    },
+    {
+      "id": "ma/core.py:set_fill_value:512",
+      "query": "Set the filling value of a, if a is a masked array."
+    },
+    {
+      "id": "ma/core.py:_mask_propagate:8185",
+      "query": "Mask whole 1-d vectors of an array that contain masked values."
+    },
+    {
+      "id": "polynomial/legendre.py:legval2d:913",
+      "query": "Evaluate a 2-D Legendre series at points (x, y)."
+    },
+    {
+      "id": "ma/core.py:_comparison:4203",
+      "query": "Compare self with other using operator.eq or operator.ne."
+    },
+    {
+      "id": "f2py/symbolic.py:polynomial_atoms:745",
+      "query": "Return a set of expressions used as atoms in polynomial self."
+    },
+    {
+      "id": "_core/fromnumeric.py:swapaxes:579",
+      "query": "Interchange two axes of an array."
+    },
+    {
+      "id": "polynomial/chebyshev.py:chebmulx:655",
+      "query": "Multiply a Chebyshev series by x."
+    },
+    {
+      "id": "_core/defchararray.py:splitlines:1089",
+      "query": "For each element in self, return a list of the lines in the element, breaking at line boundaries."
+    },
+    {
+      "id": "_core/strings.py:rjust:787",
+      "query": "Return an array with the elements of a right-justified in a string of length width."
+    },
+    {
+      "id": "polynomial/_polybase.py:_format_term:437",
+      "query": "Format a single term in the expansion"
+    },
+    {
+      "id": "polynomial/polynomial.py:polyval2d:845",
+      "query": "Evaluate a 2-D polynomial at points (x, y)."
+    },
+    {
+      "id": "lib/_shape_base_impl.py:dstack:670",
+      "query": "Stack arrays in sequence depth wise (along third axis)."
+    },
+    {
+      "id": "testing/_private/utils.py:break_cycles:2546",
+      "query": "Break reference cycles by calling gc.collect Objects can call other objects' methods (for instance, another object's __del__) inside their own __del__."
+    },
+    {
+      "id": "lib/_polynomial_impl.py:roots:1214",
+      "query": "The roots of the polynomial, where self(x) == 0"
+    },
+    {
+      "id": "matrixlib/defmatrix.py:ptp:765",
+      "query": "Peak-to-peak (maximum - minimum) value along the given axis."
+    },
+    {
+      "id": "ma/timer_comparison.py:assert_array_compare:47",
+      "query": "Assert that a comparison of two masked arrays is satisfied elementwise."
+    },
+    {
+      "id": "_core/fromnumeric.py:searchsorted:1448",
+      "query": "Find indices where elements should be inserted to maintain order."
+    },
+    {
+      "id": "ma/mrecords.py:_mrreconstruct:478",
+      "query": "Build a new MaskedArray from the information stored in a pickle."
+    },
+    {
+      "id": "ma/core.py:power:7169",
+      "query": "Returns element-wise base array raised to power from second array."
+    },
+    {
+      "id": "_core/einsumfunc.py:_compute_size_by_dict:58",
+      "query": "Computes the product of the elements in indices based on the dictionary idx_dict."
+    },
+    {
+      "id": "lib/_utils_impl.py:get_include:73",
+      "query": "Return the directory that contains the NumPy \\*.h header files."
+    },
+    {
+      "id": "testing/_private/extbuild.py:_convert_str_to_file:117",
+      "query": "Helper function to create a file source.c in dirname that contains the string in source."
+    },
+    {
+      "id": "ma/core.py:argsort:7250",
+      "query": "Function version of the eponymous method."
+    },
+    {
+      "id": "lib/_index_tricks_impl.py:diag_indices_from:1019",
+      "query": "Return the indices to access the main diagonal of an n-dimensional array."
+    },
+    {
+      "id": "lib/_nanfunctions_impl.py:nanmax:384",
+      "query": "Return the maximum of an array or maximum along an axis, ignoring any NaNs."
+    },
+    {
+      "id": "polynomial/chebyshev.py:chebfromroots:514",
+      "query": "Generate a Chebyshev series with given roots."
+    },
+    {
+      "id": "_core/multiarray.py:empty_like:108",
+      "query": "empty_like(prototype, dtype=None, order='K', subok=True, shape=None, *, device=None)"
+    },
+    {
+      "id": "ma/mrecords.py:__getitem__:285",
+      "query": "Returns all the fields sharing the same fieldname base."
+    },
+    {
+      "id": "f2py/symbolic.py:as_symbol:944",
+      "query": "Return object as SYMBOL expression (variable or unparsed expression)."
+    },
+    {
+      "id": "matlib.py:ones:65",
+      "query": "Matrix of ones."
+    },
+    {
+      "id": "ma/core.py:cumsum:5301",
+      "query": "Return the cumulative sum of the array elements over the given axis."
+    },
+    {
+      "id": "_core/records.py:_setfieldnames:146",
+      "query": "convert input field names into a list and assign to the _names attribute"
+    },
+    {
+      "id": "ma/core.py:filled:3866",
+      "query": "Return a copy of self, with masked values filled with a given value."
+    },
+    {
+      "id": "lib/_type_check_impl.py:iscomplex:176",
+      "query": "Returns a bool array, where True if input element is complex."
+    },
+    {
+      "id": "lib/format.py:_wrap_header_guess_version:411",
+      "query": "Like _wrap_header, but chooses an appropriate version given the contents"
+    },
+    {
+      "id": "polynomial/chebyshev.py:chebadd:569",
+      "query": "Add one Chebyshev series to another."
+    },
+    {
+      "id": "testing/_private/extbuild.py:_make_methods:127",
+      "query": "Turns the name, signature, code in functions into complete functions and lists them in a methods_table."
+    },
+    {
+      "id": "_core/_ufunc_config.py:geterr:110",
+      "query": "Get the current way of handling floating-point errors."
+    },
+    {
+      "id": "ma/core.py:_get_dtype_of:242",
+      "query": "Convert the argument for *_fill_value into a dtype"
+    },
+    {
+      "id": "_core/fromnumeric.py:matrix_transpose:710",
+      "query": "Transposes a matrix (or a stack of matrices) x."
+    },
+    {
+      "id": "lib/_twodim_base_impl.py:triu:498",
+      "query": "Upper triangle of an array."
+    },
+    {
+      "id": "ma/core.py:view:3203",
+      "query": "Return a view of the MaskedArray data."
+    },
+    {
+      "id": "ma/core.py:__imul__:4457",
+      "query": "Multiply self by other in-place."
+    },
+    {
+      "id": "ma/mrecords.py:_data:156",
+      "query": "Returns the data as a recarray."
+    },
+    {
+      "id": "fft/_helper.py:rfftfreq:181",
+      "query": "Return the Discrete Fourier Transform sample frequencies (for usage with rfft, irfft)."
+    },
+    {
+      "id": "ma/core.py:is_masked:6922",
+      "query": "Determine whether input has masked values."
+    },
+    {
+      "id": "lib/_iotools.py:upgrade:725",
+      "query": "Find the best converter for a given string, and return the result."
+    },
+    {
+      "id": "_core/records.py:pprint:264",
+      "query": "Pretty-print all fields."
+    },
+    {
+      "id": "polynomial/chebyshev.py:chebval2d:1171",
+      "query": "Evaluate a 2-D Chebyshev series at points (x, y)."
+    },
+    {
+      "id": "lib/_arraypad_impl.py:_get_linear_ramps:186",
+      "query": "Construct linear ramps for empty-padded array in given dimension."
+    },
+    {
+      "id": "_core/strings.py:_splitlines:1420",
+      "query": "For each element in a, return a list of the lines in the element, breaking at line boundaries."
+    },
+    {
+      "id": "polynomial/polyutils.py:_as_int:703",
+      "query": "Like operator.index, but emits a custom exception when passed an incorrect type"
+    },
+    {
+      "id": "polynomial/polynomial.py:polydiv:369",
+      "query": "Divide one polynomial by another."
+    },
+    {
+      "id": "lib/_npyio_impl.py:savetxt:1413",
+      "query": "Save an array to a text file."
+    },
+    {
+      "id": "polynomial/polyutils.py:_fit:582",
+      "query": "Helper function used to implement the <type>fit functions."
+    },
+    {
+      "id": "ma/core.py:minimum_fill_value:322",
+      "query": "Return the maximum value that can be represented by the dtype of an object."
+    },
+    {
+      "id": "fft/_pocketfft.py:fft:114",
+      "query": "Compute the one-dimensional discrete Fourier Transform."
+    },
+    {
+      "id": "_core/defchararray.py:ljust:948",
+      "query": "Return an array with the elements of self left-justified in a string of length width."
+    },
+    {
+      "id": "polynomial/_polybase.py:_str_term_ascii:410",
+      "query": "String representation of a single polynomial term using ** and _ to represent superscripts and subscripts, respectively."
+    },
+    {
+      "id": "_core/defchararray.py:capitalize:742",
+      "query": "Return a copy of self with only the first character of each element capitalized."
+    },
+    {
+      "id": "ma/core.py:resize:7732",
+      "query": "Return a new masked array with the specified size and shape."
+    },
+    {
+      "id": "_core/records.py:array:945",
+      "query": "Construct a record array from a wide-variety of objects."
+    },
+    {
+      "id": "lib/_scimath_impl.py:arctanh:592",
+      "query": "Compute the inverse hyperbolic tangent of x."
+    },
+    {
+      "id": "ma/core.py:reshape:4792",
+      "query": "Give a new shape to the array without changing its data."
+    },
+    {
+      "id": "f2py/crackfortran.py:crackline:696",
+      "query": "reset=-1 --- initialize reset=0 --- crack the line reset=1 --- final check if mismatch of blocks occurred"
+    },
+    {
+      "id": "_core/multiarray.py:unpackbits:1252",
+      "query": "unpackbits(a, /, axis=None, count=None, bitorder='big')"
+    },
+    {
+      "id": "_core/numerictypes.py:issubsctype:332",
+      "query": "Determine if the first argument is a subclass of the second argument."
+    },
+    {
+      "id": "testing/_private/utils.py:_get_mem_available:2631",
+      "query": "Return available memory in bytes, or None if unknown."
+    },
+    {
+      "id": "polynomial/hermite_e.py:hermegrid3d:1025",
+      "query": "Evaluate a 3-D HermiteE series on the Cartesian product of x, y, and z."
+    },
+    {
+      "id": "ma/core.py:flatten_structured_array:2555",
+      "query": "Flatten a structured array."
+    },
+    {
+      "id": "ma/extras.py:intersect1d:1355",
+      "query": "Returns the unique elements common to both arrays."
+    },
+    {
+      "id": "lib/_datasource.py:__init__:572",
+      "query": "Create a Repository with a shared url or directory of baseurl."
+    },
+    {
+      "id": "lib/_polynomial_impl.py:deriv:1443",
+      "query": "Return a derivative of this polynomial."
+    },
+    {
+      "id": "_core/multiarray.py:inner:290",
+      "query": "inner(a, b, /)"
+    },
+    {
+      "id": "f2py/crackfortran.py:getlincoef:2307",
+      "query": "Obtain a and b when e == \"a*x+b\", where x is a symbol in xset."
+    },
+    {
+      "id": "_core/strings.py:startswith:428",
+      "query": "Returns a boolean array which is True where the string element in a starts with prefix, otherwise False."
+    },
+    {
+      "id": "_core/_internal.py:get_data:369",
+      "query": "Deprecated getter for the _ctypes.data property."
+    },
+    {
+      "id": "testing/_private/utils.py:measure:1503",
+      "query": "Return elapsed time for executing code in the namespace of the caller."
+    },
+    {
+      "id": "ma/extras.py:count_masked:48",
+      "query": "Count the number of masked elements along the given axis."
+    },
+    {
+      "id": "polynomial/laguerre.py:lagval2d:891",
+      "query": "Evaluate a 2-D Laguerre series at points (x, y)."
+    },
+    {
+      "id": "_core/strings.py:capitalize:1150",
+      "query": "Return a copy of a with only the first character of each element capitalized."
+    },
+    {
+      "id": "_core/multiarray.py:dot:762",
+      "query": "dot(a, b, out=None)"
+    },
+    {
+      "id": "_core/_internal.py:_promote_fields:449",
+      "query": "Perform type promotion for two structured dtypes."
+    },
+    {
+      "id": "lib/_arraypad_impl.py:_as_pairs:470",
+      "query": "Broadcast x to an array with the shape (ndim, 2)."
+    },
+    {
+      "id": "_utils/_inspect.py:getargspec:96",
+      "query": "Get the names and default values of a function's arguments."
+    },
+    {
+      "id": "lib/_histograms_impl.py:_search_sorted_inclusive:461",
+      "query": "Like searchsorted, but where the last item in v is placed on the right."
+    },
+    {
+      "id": "polynomial/laguerre.py:lag2poly:142",
+      "query": "Convert a Laguerre series to a polynomial."
+    },
+    {
+      "id": "testing/_private/utils.py:__call__:2448",
+      "query": "Function decorator to apply certain suppressions to a whole function."
+    },
+    {
+      "id": "lib/recfunctions.py:stack_arrays:1325",
+      "query": "Superposes arrays fields by fields"
+    },
+    {
+      "id": "linalg/_linalg.py:solve:321",
+      "query": "Solve a linear matrix equation, or system of linear scalar equations."
+    },
+    {
+      "id": "polynomial/polyutils.py:_fromroots:443",
+      "query": "Helper function used to implement the <type>fromroots functions."
+    },
+    {
+      "id": "lib/_ufunclike_impl.py:fix:17",
+      "query": "Round to nearest integer towards zero."
+    },
+    {
+      "id": "lib/recfunctions.py:drop_fields:506",
+      "query": "Return a new array with fields in drop_names dropped."
+    },
+    {
+      "id": "_core/defchararray.py:zfill:1176",
+      "query": "Return the numeric string left-filled with zeros in a string of length width."
+    },
+    {
+      "id": "_core/shape_base.py:_concatenate_shapes:644",
+      "query": "Given array shapes, return the resulting shape and slices prefixes."
+    },
+    {
+      "id": "ma/core.py:set_display:2459",
+      "query": "Set the string to print for masked values."
+    },
+    {
+      "id": "matrixlib/defmatrix.py:asmatrix:36",
+      "query": "Interpret the input as a matrix."
+    },
+    {
+      "id": "lib/_arraysetops_impl.py:unique_all:409",
+      "query": "Find the unique elements of an array, and counts, inverse, and indices."
+    },
+    {
+      "id": "fft/_pocketfft.py:ifft2:1139",
+      "query": "Compute the 2-dimensional inverse discrete Fourier Transform."
+    },
+    {
+      "id": "f2py/capi_maps.py:routsign2map:589",
+      "query": "name,NAME,begintitle,endtitle rname,ctype,rformat routdebugshowvalue"
+    },
+    {
+      "id": "_core/_internal.py:_gcd:862",
+      "query": "Calculate the greatest common divisor of a and b"
+    },
+    {
+      "id": "ma/core.py:masked_inside:2173",
+      "query": "Mask an array inside a given interval."
+    },
+    {
+      "id": "testing/_private/utils.py:assert_array_max_ulp:1747",
+      "query": "Check that all items of arrays differ in at most N Units in the Last Place."
+    },
+    {
+      "id": "_core/getlimits.py:smallest_normal:599",
+      "query": "Return the value for the smallest normal."
+    },
+    {
+      "id": "lib/_iotools.py:update:765",
+      "query": "Set StringConverter attributes directly."
+    },
+    {
+      "id": "_core/memmap.py:flush:322",
+      "query": "Write any changes in the array to the file on disk."
+    },
+    {
+      "id": "fft/_pocketfft.py:rfft:319",
+      "query": "Compute the one-dimensional discrete Fourier Transform for real input."
+    },
+    {
+      "id": "polynomial/hermite.py:hermint:679",
+      "query": "Integrate a Hermite series."
+    },
+    {
+      "id": "ma/core.py:_recursive_filled:2541",
+      "query": "Recursively fill a with fill_value."
+    },
+    {
+      "id": "_core/numerictypes.py:isdtype:382",
+      "query": "Determine if a provided dtype is of a specified data type kind."
+    },
+    {
+      "id": "_core/einsumfunc.py:einsum:1058",
+      "query": "einsum(subscripts, *operands, out=None, dtype=None, order='K', casting='safe', optimize=False)"
+    },
+    {
+      "id": "polynomial/polyutils.py:_add:555",
+      "query": "Helper function used to implement the <type>add functions."
+    },
+    {
+      "id": "_core/fromnumeric.py:argsort:1131",
+      "query": "Returns the indices that would sort an array."
+    },
+    {
+      "id": "lib/_stride_tricks_impl.py:broadcast_to:368",
+      "query": "Broadcast an array to a new shape."
+    },
+    {
+      "id": "lib/_shape_base_impl.py:apply_along_axis:275",
+      "query": "Apply a function to 1-D slices along the given axis."
+    },
+    {
+      "id": "ma/core.py:__array_wrap__:3143",
+      "query": "Special hook for ufuncs."
+    },
+    {
+      "id": "ma/core.py:masked_greater_equal:2032",
+      "query": "Mask an array where greater than or equal to a given value."
+    },
+    {
+      "id": "lib/recfunctions.py:flatten_descr:170",
+      "query": "Flatten a structured data-type description."
+    },
+    {
+      "id": "_core/_internal.py:data:317",
+      "query": "A pointer to the memory area of the array as a Python integer."
+    },
+    {
+      "id": "_core/_string_helpers.py:english_upper:44",
+      "query": "Apply English case rules to convert ASCII strings to all upper case."
+    },
+    {
+      "id": "ma/core.py:anom:5472",
+      "query": "Compute the anomalies (deviations from the arithmetic mean) along the given axis."
+    },
+    {
+      "id": "polynomial/legendre.py:leg2poly:149",
+      "query": "Convert a Legendre series to a polynomial."
+    },
+    {
+      "id": "ma/core.py:masked_where:1882",
+      "query": "Mask an array where a condition is met."
+    },
+    {
+      "id": "_core/arrayprint.py:printoptions:374",
+      "query": "Context manager for setting print options."
+    },
+    {
+      "id": "_core/_internal.py:_newnames:408",
+      "query": "Given a datatype and an order object, return a new names tuple, with the order indicated"
+    },
+    {
+      "id": "ma/core.py:masked_less_equal:2086",
+      "query": "Mask an array where less than or equal to a given value."
+    },
+    {
+      "id": "testing/_private/utils.py:temppath:2096",
+      "query": "Context manager for temporary files."
+    },
+    {
+      "id": "_core/strings.py:rfind:272",
+      "query": "For each element, return the highest index in the string where substring sub is found, such that sub is contained in the range [start, end)."
+    },
+    {
+      "id": "lib/_datasource.py:_sanitize_relative_path:413",
+      "query": "Return a sanitised relative path for which os.path.abspath(os.path.join(base, path)).startswith(base)"
+    },
+    {
+      "id": "_utils/__init__.py:_rename_parameter:34",
+      "query": "Generate decorator for backward-compatible keyword renaming."
+    },
+    {
+      "id": "ma/core.py:__init__:927",
+      "query": "DomainGreaterEqual(v)(x) = true where x < v"
+    },
+    {
+      "id": "f2py/symbolic.py:as_real:974",
+      "query": "Return object as REAL constant."
+    },
+    {
+      "id": "lib/recfunctions.py:find_duplicates:1419",
+      "query": "Find the duplicates in a structured array along a given key"
+    },
+    {
+      "id": "ma/mrecords.py:tolist:416",
+      "query": "Return the data portion of the array as a list."
+    },
+    {
+      "id": "_core/numeric.py:astype:2619",
+      "query": "Copies an array to a specified data type."
+    },
+    {
+      "id": "f2py/crackfortran.py:traverse:3561",
+      "query": "Traverse f2py data structure with the following visit function:"
+    },
+    {
+      "id": "lib/recfunctions.py:_get_fields_and_offsets:854",
+      "query": "Returns a flat list of (dtype, count, offset) tuples of all the scalar fields in the dtype \"dt\", including nested fields, in left to right order."
+    },
+    {
+      "id": "_core/strings.py:lstrip:898",
+      "query": "For each element in a, return a copy with the leading characters removed."
+    },
+    {
+      "id": "lib/_type_check_impl.py:isrealobj:313",
+      "query": "Return True if x is a not complex type or an array of complex numbers."
+    },
+    {
+      "id": "polynomial/legendre.py:legint:704",
+      "query": "Integrate a Legendre series."
+    },
+    {
+      "id": "lib/_function_base_impl.py:sinc:3753",
+      "query": "Return the normalized sinc function."
+    },
+    {
+      "id": "polynomial/chebyshev.py:_zseries_int:309",
+      "query": "Integrate a z-series."
+    },
+    {
+      "id": "polynomial/_polybase.py:basis:1121",
+      "query": "Series basis polynomial of degree deg."
+    },
+    {
+      "id": "_core/defchararray.py:isdigit:873",
+      "query": "Returns true for each element if all characters in the string are digits and there is at least one character, false otherwise."
+    },
+    {
+      "id": "ma/core.py:__init__:911",
+      "query": "DomainGreater(v)(x) = true where x <= v"
+    },
+    {
+      "id": "lib/_arraysetops_impl.py:_unpack_tuple:132",
+      "query": "Unpacks one-element tuples for use as return values"
+    },
+    {
+      "id": "_core/_internal.py:_ufunc_doc_signature_formatter:893",
+      "query": "Builds a signature string which resembles PEP 457"
+    },
+    {
+      "id": "polynomial/laguerre.py:laggrid3d:1050",
+      "query": "Evaluate a 3-D Laguerre series on the Cartesian product of x, y, and z."
+    },
+    {
+      "id": "lib/recfunctions.py:apply_along_fields:1187",
+      "query": "Apply function 'func' as a reduction across fields of a structured array."
+    },
+    {
+      "id": "lib/_function_base_impl.py:_lerp:4639",
+      "query": "Compute the linear interpolation weighted by gamma on each point of two same shape array."
+    },
+    {
+      "id": "_core/getlimits.py:min:709",
+      "query": "Minimum value of given dtype."
+    },
+    {
+      "id": "lib/_arraysetops_impl.py:setdiff1d:1178",
+      "query": "Find the set difference of two arrays."
+    },
+    {
+      "id": "f2py/symbolic.py:as_integer:963",
+      "query": "Return object as INTEGER constant."
+    },
+    {
+      "id": "linalg/_linalg.py:_multi_dot_matrix_chain_order:2982",
+      "query": "Return a np.array that encodes the optimal order of multiplications."
+    },
+    {
+      "id": "_core/_internal.py:shape_as:298",
+      "query": "Return the shape tuple as an array of some other c-types type."
+    },
+    {
+      "id": "ma/timer_comparison.py:test_2:150",
+      "query": "Tests conversions and indexing."
+    },
+    {
+      "id": "linalg/_linalg.py:lstsq:2395",
+      "query": "Return the least-squares solution to a linear matrix equation."
+    },
+    {
+      "id": "_typing/_add_docstring.py:_parse_docstrings:27",
+      "query": "Convert all docstrings in _docstrings_list into a single sphinx-legible text block."
+    },
+    {
+      "id": "polynomial/polynomial.py:polyval3d:953",
+      "query": "Evaluate a 3-D polynomial at points (x, y, z)."
+    },
+    {
+      "id": "lib/_histograms_impl.py:_ravel_and_check_weights:282",
+      "query": "Check a and weights have matching shapes, and ravel both"
+    },
+    {
+      "id": "_core/numerictypes.py:sctype2char:538",
+      "query": "Return the string representation of a scalar dtype."
+    },
+    {
+      "id": "lib/_npyio_impl.py:loadtxt:1131",
+      "query": "Load data from a text file."
+    },
+    {
+      "id": "linalg/_linalg.py:pinv:2129",
+      "query": "Compute the (Moore-Penrose) pseudo-inverse of a matrix."
+    },
+    {
+      "id": "ma/extras.py:masked_all_like:163",
+      "query": "Empty masked array with the properties of an existing array."
+    },
+    {
+      "id": "ma/testutils.py:_assert_equal_on_sequences:86",
+      "query": "Asserts the equality of two non-array sequences."
+    },
+    {
+      "id": "ctypeslib.py:_ctype_ndarray:349",
+      "query": "Create an ndarray of the given element type and shape"
+    },
+    {
+      "id": "f2py/symbolic.py:unreplace_parenthesis:1260",
+      "query": "Inverse of replace_parenthesis."
+    },
+    {
+      "id": "polynomial/laguerre.py:lagpow:555",
+      "query": "Raise a Laguerre series to a power."
+    },
+    {
+      "id": "matrixlib/defmatrix.py:std:453",
+      "query": "Return the standard deviation of the array elements along the given axis."
+    },
+    {
+      "id": "testing/overrides.py:get_overridable_numpy_ufuncs:10",
+      "query": "List all numpy ufuncs overridable via __array_ufunc__"
+    },
+    {
+      "id": "_core/_internal.py:_copy_fields:431",
+      "query": "Return copy of structured array with padding between fields removed."
+    },
+    {
+      "id": "lib/_arraypad_impl.py:_set_reflect_both:296",
+      "query": "Pad axis of arr with reflection."
+    },
+    {
+      "id": "testing/_private/utils.py:rundocs:1332",
+      "query": "Run doctests found in the given file."
+    },
+    {
+      "id": "_core/numeric.py:base_repr:2123",
+      "query": "Return a string representation of a number in the given base system."
+    },
+    {
+      "id": "_core/arrayprint.py:_void_scalar_to_string:1469",
+      "query": "Implements the repr for structured-void scalars."
+    },
+    {
+      "id": "lib/_datasource.py:_splitzipext:276",
+      "query": "Split zip extension from filename and return filename."
+    },
+    {
+      "id": "lib/_function_base_impl.py:_get_gamma:4615",
+      "query": "Compute gamma (a.k.a 'm' or 'weight') for the linear interpolation of quantiles."
+    },
+    {
+      "id": "ma/mrecords.py:fromrecords:538",
+      "query": "Creates a MaskedRecords from a list of records."
+    },
+    {
+      "id": "polynomial/hermite_e.py:hermeval2d:890",
+      "query": "Evaluate a 2-D HermiteE series at points (x, y)."
+    },
+    {
+      "id": "lib/_arrayterator_impl.py:flat:141",
+      "query": "A 1-D flat iterator for Arrayterator objects."
+    },
+    {
+      "id": "lib/_utils_impl.py:_median_nancheck:643",
+      "query": "Utility function to check median result from data for NaN values at the end and return NaN in that case."
+    },
+    {
+      "id": "polynomial/polynomial.py:polygrid3d:1006",
+      "query": "Evaluate a 3-D polynomial on the Cartesian product of x, y and z."
+    },
+    {
+      "id": "_core/numerictypes.py:obj2sctype:235",
+      "query": "Return the scalar dtype or NumPy equivalent of Python type of an object."
+    },
+    {
+      "id": "_core/function_base.py:_needs_add_docstring:455",
+      "query": "Returns true if the only way to set the docstring of obj from python is via add_docstring."
+    },
+    {
+      "id": "lib/_arraypad_impl.py:_view_roi:58",
+      "query": "Get a view of the current region of interest during iterative padding."
+    },
+    {
+      "id": "_core/records.py:_parseFormats:122",
+      "query": "Parse the field formats"
+    },
+    {
+      "id": "_core/function_base.py:logspace:196",
+      "query": "Return numbers spaced evenly on a log scale."
+    },
+    {
+      "id": "polynomial/hermite.py:hermval2d:893",
+      "query": "Evaluate a 2-D Hermite series at points (x, y)."
+    },
+    {
+      "id": "ma/extras.py:cov:1619",
+      "query": "Estimate the covariance matrix."
+    },
+    {
+      "id": "polynomial/hermite.py:hermgrid2d:946",
+      "query": "Evaluate a 2-D Hermite series on the Cartesian product of x and y."
+    },
+    {
+      "id": "polynomial/legendre.py:legmul:466",
+      "query": "Multiply one Legendre series by another."
+    },
+    {
+      "id": "lib/format.py:read_array_header_1_0:496",
+      "query": "Read an array header from a filelike object using the 1.0 file format version."
+    },
+    {
+      "id": "polynomial/_polybase.py:cast:1160",
+      "query": "Convert series to series of this class."
+    },
+    {
+      "id": "ma/core.py:__setstate__:6539",
+      "query": "Restore the internal state of the masked array, for pickling purposes."
+    }
+  ],
+  "test_queries": [
+    {
+      "id": "polynomial/_polybase.py:roots:906",
+      "query": "Return the roots of the series polynomial."
+    },
+    {
+      "id": "_core/defchararray.py:center:754",
+      "query": "Return a copy of self with its elements centered in a string of length width."
+    },
+    {
+      "id": "lib/_function_base_impl.py:gradient:977",
+      "query": "Return the gradient of an N-dimensional array."
+    },
+    {
+      "id": "_typing/_nested_sequence.py:count:83",
+      "query": "Return the number of occurrences of value."
+    },
+    {
+      "id": "ma/core.py:tolist:6703",
+      "query": "Transforms the mvoid object into a tuple."
+    },
+    {
+      "id": "lib/_histograms_impl.py:_hist_bin_doane:164",
+      "query": "Doane's histogram bin estimator."
+    },
+    {
+      "id": "lib/_nanfunctions_impl.py:_remove_nan_1d:144",
+      "query": "Equivalent to arr1d[~arr1d.isnan()], but in a different order"
+    },
+    {
+      "id": "ma/core.py:unshare_mask:3711",
+      "query": "Copy the mask and set the sharedmask flag to False."
+    },
+    {
+      "id": "_core/strings.py:_get_num_chars:87",
+      "query": "Helper function that returns the number of characters per field in a string or unicode array."
+    },
+    {
+      "id": "_core/strings.py:zfill:851",
+      "query": "Return the numeric string left-filled with zeros."
+    },
+    {
+      "id": "polynomial/chebyshev.py:chebpow:816",
+      "query": "Raise a Chebyshev series to a power."
+    },
+    {
+      "id": "lib/format.py:magic:203",
+      "query": "Return the magic string for the given file format version."
+    },
+    {
+      "id": "_core/getlimits.py:smallest_subnormal:64",
+      "query": "Return the value for the smallest subnormal."
+    },
+    {
+      "id": "lib/_function_base_impl.py:trim_zeros:1890",
+      "query": "Remove values along a dimension which are zero along all other."
+    },
+    {
+      "id": "ma/core.py:get_fill_value:578",
+      "query": "Return the filling value of a, if any."
+    },
+    {
+      "id": "lib/_datasource.py:_findfile:589",
+      "query": "Extend DataSource method to prepend baseurl to path."
+    },
+    {
+      "id": "lib/_iotools.py:_is_bytes_like:48",
+      "query": "Check whether obj behaves like a bytes object."
+    },
+    {
+      "id": "lib/_twodim_base_impl.py:tril:442",
+      "query": "Lower triangle of an array."
+    },
+    {
+      "id": "matrixlib/defmatrix.py:flatten:382",
+      "query": "Return a flattened copy of the matrix."
+    },
+    {
+      "id": "f2py/crackfortran.py:split_by_unquoted:664",
+      "query": "Splits the line into (line[:i], line[i:]), where i is the index of first occurrence of one of the characters not within quotes, or len(line) if no such index exists"
+    },
+    {
+      "id": "ma/extras.py:in1d:1425",
+      "query": "Test whether each element of an array is also present in a second array."
+    },
+    {
+      "id": "lib/_polynomial_impl.py:roots:164",
+      "query": "Return the roots of a polynomial with coefficients given in p."
+    },
+    {
+      "id": "ma/extras.py:_ezclump:2167",
+      "query": "Finds the clumps (groups of data with the same values) for a 1D bool array."
+    },
+    {
+      "id": "lib/_type_check_impl.py:nan_to_num:374",
+      "query": "Replace NaN with zero and infinity with large finite numbers (default behaviour) or with the numbers defined by the user using the nan, posinf and/or neginf keywords."
+    },
+    {
+      "id": "_core/fromnumeric.py:trace:1832",
+      "query": "Return the sum along diagonals of the array."
+    },
+    {
+      "id": "lib/_function_base_impl.py:bartlett:3159",
+      "query": "Return the Bartlett window."
+    },
+    {
+      "id": "polynomial/_polybase.py:_get_coefficients:257",
+      "query": "Interpret other as polynomial coefficients."
+    },
+    {
+      "id": "ma/core.py:round_:8128",
+      "query": "Return a copy of a, rounded to 'decimals' places."
+    },
+    {
+      "id": "polynomial/chebyshev.py:_cseries_to_zseries:133",
+      "query": "Convert Chebyshev series to z-series."
+    },
+    {
+      "id": "ma/extras.py:polyfit:2287",
+      "query": "Any masked values in x is propagated in y, and vice-versa."
+    },
+    {
+      "id": "lib/_function_base_impl.py:quantile:4284",
+      "query": "Compute the q-th quantile of the data along the specified axis."
+    },
+    {
+      "id": "lib/_nanfunctions_impl.py:_nan_mask:43",
+      "query": "Parameters ---------- a : array-like Input array with at least 1 dimension."
+    },
+    {
+      "id": "_core/multiarray.py:ravel_multi_index:996",
+      "query": "ravel_multi_index(multi_index, dims, mode='raise', order='C')"
+    },
+    {
+      "id": "polynomial/legendre.py:legpow:583",
+      "query": "Raise a Legendre series to a power."
+    },
+    {
+      "id": "polynomial/polynomial.py:polyder:466",
+      "query": "Differentiate a polynomial."
+    },
+    {
+      "id": "ma/core.py:__rpow__:4415",
+      "query": "Raise other to the power self, masking the potential NaNs/Infs"
+    },
+    {
+      "id": "_array_api_info.py:capabilities:63",
+      "query": "Return a dictionary of array API library capabilities."
+    },
+    {
+      "id": "ma/core.py:__init__:874",
+      "query": "domain_tan(eps) = true where abs(cos(x)) < eps)"
+    },
+    {
+      "id": "_core/shape_base.py:_block_info_recursion:701",
+      "query": "Returns the shape of the final array, along with a list of slices and a list of arrays that can be used for assignment inside the new array"
+    },
+    {
+      "id": "ma/core.py:common_fill_value:591",
+      "query": "Return the common filling value of two masked arrays, if any."
+    },
+    {
+      "id": "lib/_histograms_impl.py:histogramdd:918",
+      "query": "Compute the multidimensional histogram of some data."
+    },
+    {
+      "id": "testing/_private/extbuild.py:_make_source:167",
+      "query": "Combines the code fragments into source code ready to be compiled"
+    },
+    {
+      "id": "_core/numeric.py:argwhere:592",
+      "query": "Find the indices of array elements that are non-zero, grouped by element."
+    },
+    {
+      "id": "lib/_scimath_impl.py:_fix_int_lt_zero:126",
+      "query": "Convert x to double if it has real, negative components."
+    },
+    {
+      "id": "polynomial/polyutils.py:as_series:66",
+      "query": "Return argument as a list of 1-d arrays."
+    },
+    {
+      "id": "lib/_datasource.py:_iswritemode:269",
+      "query": "Test if the given mode will open a file for writing."
+    },
+    {
+      "id": "testing/_private/extbuild.py:compile_extension_module:84",
+      "query": "Build an extension module and return the filename of the resulting native code file."
+    },
+    {
+      "id": "polynomial/chebyshev.py:chebgrid2d:1214",
+      "query": "Evaluate a 2-D Chebyshev series on the Cartesian product of x and y."
+    },
+    {
+      "id": "lib/_twodim_base_impl.py:diagflat:319",
+      "query": "Create a two-dimensional array with the flattened input as a diagonal."
+    },
+    {
+      "id": "lib/_function_base_impl.py:_call_as_normal:2487",
+      "query": "Return arrays with the results of pyfunc broadcast (vectorized) over args and kwargs not in excluded."
+    },
+    {
+      "id": "ma/core.py:mean:5416",
+      "query": "Returns the average of the array elements along given axis."
+    },
+    {
+      "id": "_core/_ufunc_config.py:seterrcall:218",
+      "query": "Set the floating-point error callback function or log object."
+    },
+    {
+      "id": "ma/core.py:array:6905",
+      "query": "Shortcut to MaskedArray."
+    },
+    {
+      "id": "_core/fromnumeric.py:mean:3736",
+      "query": "Compute the arithmetic mean along the specified axis."
+    },
+    {
+      "id": "_core/numeric.py:rollaxis:1296",
+      "query": "Roll the specified axis backwards, until it lies in a given position."
+    },
+    {
+      "id": "_core/records.py:find_duplicate:47",
+      "query": "Find duplication in a list, return a list of duplicated elements"
+    },
+    {
+      "id": "f2py/capi_maps.py:f2cexpr:238",
+      "query": "Rewrite Fortran expression as f2py supported C expression."
+    },
+    {
+      "id": "polynomial/laguerre.py:lagder:592",
+      "query": "Differentiate a Laguerre series."
+    },
+    {
+      "id": "matlib.py:identity:154",
+      "query": "Returns the square identity matrix of given size."
+    },
+    {
+      "id": "f2py/symbolic.py:as_number:950",
+      "query": "Return object as INTEGER or REAL constant."
+    },
+    {
+      "id": "ma/extras.py:apply_over_axes:473",
+      "query": "(This docstring will be overwritten)"
+    },
+    {
+      "id": "lib/_ufunclike_impl.py:isposinf:71",
+      "query": "Test element-wise for positive infinity, return result as bool array."
+    },
+    {
+      "id": "lib/_iotools.py:upgrade_mapper:544",
+      "query": "Upgrade the mapper of a StringConverter by adding a new function and its corresponding default."
+    },
+    {
+      "id": "_utils/_inspect.py:getargvalues:113",
+      "query": "Get information about arguments passed into a particular frame."
+    },
+    {
+      "id": "_core/defchararray.py:islower:885",
+      "query": "Returns true for each element if all cased characters in the string are lowercase and there is at least one cased character, false otherwise."
+    },
+    {
+      "id": "lib/format.py:_filter_header:569",
+      "query": "Clean up 'L' in npz header ints."
+    },
+    {
+      "id": "_core/multiarray.py:concatenate:181",
+      "query": "concatenate( (a1, a2, ...), axis=0, out=None, dtype=None, casting=\"same_kind\" )"
+    },
+    {
+      "id": "lib/_function_base_impl.py:insert:5457",
+      "query": "Insert values along the given axis before the given indices."
+    },
+    {
+      "id": "linalg/_linalg.py:trace:3139",
+      "query": "Returns the sum along the specified diagonals of a matrix (or a stack of matrices) x."
+    },
+    {
+      "id": "ma/core.py:argmin:5727",
+      "query": "Return array of indices to the minimum values along the given axis."
+    },
+    {
+      "id": "lib/mixins.py:_numeric_methods:46",
+      "query": "Implement forward, reflected and inplace binary methods with a ufunc."
+    },
+    {
+      "id": "ma/core.py:__array_finalize__:3050",
+      "query": "Finalizes the masked array."
+    },
+    {
+      "id": "random/_pickle.py:__generator_ctor:44",
+      "query": "Pickling helper function that returns a Generator object"
+    },
+    {
+      "id": "f2py/crackfortran.py:postcrack:2060",
+      "query": "TODO: function return values determine expression types if in argument list"
+    },
+    {
+      "id": "lib/format.py:write_array_header_1_0:470",
+      "query": "Write the header for an array using the 1.0 format."
+    },
+    {
+      "id": "lib/_twodim_base_impl.py:_min_int:34",
+      "query": "get small int that fits the range"
+    },
+    {
+      "id": "ma/mrecords.py:openfile:640",
+      "query": "Opens the file handle of file fname."
+    },
+    {
+      "id": "ma/core.py:__init__:850",
+      "query": "domain_check_interval(a,b)(x) = true where x < a or y > b"
+    },
+    {
+      "id": "ma/core.py:dot:8203",
+      "query": "Return the dot product of two arrays."
+    },
+    {
+      "id": "_utils/_inspect.py:formatargvalues:168",
+      "query": "Format an argument spec from the 4 values returned by getargvalues."
+    },
+    {
+      "id": "f2py/_backends/_backend.py:compile:44",
+      "query": "Compile the wrapper."
+    },
+    {
+      "id": "__config__.py:_cleanup:19",
+      "query": "Removes empty values in a dict recursively This ensures we remove values that Meson could not provide to CONFIG"
+    },
+    {
+      "id": "lib/_npyio_impl.py:fromregex:1646",
+      "query": "Construct an array from a text file, using regular expression parsing."
+    },
+    {
+      "id": "lib/_arrayterator_impl.py:__getitem__:99",
+      "query": "Return a new arrayterator."
+    },
+    {
+      "id": "ctypeslib.py:as_array:520",
+      "query": "Create a numpy array from a ctypes array or POINTER."
+    },
+    {
+      "id": "lib/_polynomial_impl.py:variable:1203",
+      "query": "The name of the polynomial variable"
+    },
+    {
+      "id": "lib/_twodim_base_impl.py:histogram2d:656",
+      "query": "Compute the bi-dimensional histogram of two data samples."
+    },
+    {
+      "id": "testing/overrides.py:allows_array_ufunc_override:27",
+      "query": "Determine if a function can be overridden via __array_ufunc__"
+    },
+    {
+      "id": "lib/recfunctions.py:_izip_records:304",
+      "query": "Returns an iterator of concatenated items from a sequence of arrays."
+    },
+    {
+      "id": "ma/testutils.py:assert_equal:112",
+      "query": "Asserts that two items are equal."
+    },
+    {
+      "id": "linalg/_linalg.py:eigvalsh:1230",
+      "query": "Compute the eigenvalues of a complex Hermitian or real symmetric matrix."
+    },
+    {
+      "id": "lib/_datasource.py:abspath:371",
+      "query": "Return absolute path of file in the DataSource directory."
+    },
+    {
+      "id": "matrixlib/defmatrix.py:ravel:903",
+      "query": "Return a flattened matrix."
+    },
+    {
+      "id": "ma/core.py:fromflex:8706",
+      "query": "Build a masked array from a suitable flexible-type array."
+    },
+    {
+      "id": "polynomial/_polybase.py:copy:666",
+      "query": "Return a copy."
+    },
+    {
+      "id": "ctypeslib.py:load_library:88",
+      "query": "It is possible to load a library using"
+    },
+    {
+      "id": "lib/_arraysetops_impl.py:in1d:763",
+      "query": "Test whether each element of a 1-D array is also present in a second array."
+    },
+    {
+      "id": "polynomial/polyutils.py:mapdomain:288",
+      "query": "Apply linear map to input points."
+    },
+    {
+      "id": "lib/_arrayterator_impl.py:shape:170",
+      "query": "The shape of the array to be iterated over."
+    },
+    {
+      "id": "ma/mrecords.py:__getstate__:432",
+      "query": "Return the internal state of the masked array."
+    },
+    {
+      "id": "f2py/capi_maps.py:getctype:187",
+      "query": "Determines C type"
+    },
+    {
+      "id": "lib/_iotools.py:str2bool:385",
+      "query": "Tries to transform a string supposed to represent a boolean to a boolean."
+    },
+    {
+      "id": "ma/core.py:toflex:6468",
+      "query": "Transforms a masked array into a flexible-type array."
+    },
+    {
+      "id": "_core/fromnumeric.py:argpartition:877",
+      "query": "Perform an indirect partition along the given axis using the algorithm specified by the kind keyword."
+    },
+    {
+      "id": "testing/_private/utils.py:assert_warns:1902",
+      "query": "Fail unless the given callable throws the specified warning."
+    },
+    {
+      "id": "linalg/_linalg.py:matrix_norm:3419",
+      "query": "Computes the matrix norm of a matrix (or a stack of matrices) x."
+    },
+    {
+      "id": "polynomial/chebyshev.py:chebfit:1504",
+      "query": "Least squares fit of Chebyshev series to data."
+    },
+    {
+      "id": "polynomial/hermite.py:hermfromroots:258",
+      "query": "Generate a Hermite series with given roots."
+    },
+    {
+      "id": "lib/mixins.py:_disables_array_ufunc:10",
+      "query": "True when __array_ufunc__ is set to None."
+    },
+    {
+      "id": "ma/core.py:_replace_dtype_fields_recursive:1328",
+      "query": "Private function allowing recursion in _replace_dtype_fields."
+    },
+    {
+      "id": "lib/_function_base_impl.py:rot90:154",
+      "query": "Rotate an array by 90 degrees in the plane specified by axes."
+    },
+    {
+      "id": "fft/_helper.py:ifftshift:78",
+      "query": "The inverse of fftshift."
+    },
+    {
+      "id": "testing/_private/utils.py:assert_array_equal:897",
+      "query": "Raises an AssertionError if two array_like objects are not equal."
+    },
+    {
+      "id": "lib/recfunctions.py:recursive_fill_fields:33",
+      "query": "Fills fields from output with fields from input, with support for nested structures."
+    },
+    {
+      "id": "ma/core.py:__repr__:4090",
+      "query": "Literal string representation."
+    },
+    {
+      "id": "lib/_npyio_impl.py:load:309",
+      "query": "Load arrays or pickled objects from .npy, .npz or pickled files."
+    },
+    {
+      "id": "lib/_nanfunctions_impl.py:_copyto:115",
+      "query": "Replace values in a with NaN where mask is True."
+    },
+    {
+      "id": "polynomial/hermite_e.py:hermeval3d:980",
+      "query": "Evaluate a 3-D Hermite_e series at points (x, y, z)."
+    },
+    {
+      "id": "polynomial/legendre.py:leggrid3d:1048",
+      "query": "Evaluate a 3-D Legendre series on the Cartesian product of x, y, and z."
+    },
+    {
+      "id": "polynomial/_polybase.py:degree:677",
+      "query": "The degree of the series."
+    },
+    {
+      "id": "ma/core.py:hardmask:3667",
+      "query": "Specifies whether values can be unmasked through assignments."
+    },
+    {
+      "id": "_core/strings.py:endswith:469",
+      "query": "Returns a boolean array which is True where the string element in a ends with suffix, otherwise False."
+    },
+    {
+      "id": "polynomial/legendre.py:legline:229",
+      "query": "Legendre series whose graph is a straight line."
+    },
+    {
+      "id": "lib/_scimath_impl.py:_fix_real_abs_gt_1:154",
+      "query": "Convert x to complex if it has real components x_i with abs(x_i)>1."
+    },
+    {
+      "id": "lib/_arraypad_impl.py:_set_pad_area:129",
+      "query": "Set empty-padded area in given dimension."
+    },
+    {
+      "id": "ma/core.py:_recursive_printoption:2489",
+      "query": "Puts printoptions in result where mask is True."
+    },
+    {
+      "id": "lib/_iotools.py:validate:311",
+      "query": "Validate a list of strings as field names for a structured array."
+    },
+    {
+      "id": "lib/_stride_tricks_impl.py:broadcast_arrays:482",
+      "query": "Broadcast any number of arrays against each other."
+    },
+    {
+      "id": "lib/_function_base_impl.py:asarray_chkfinite:580",
+      "query": "Convert the input to an array, checking for NaNs or Infs."
+    },
+    {
+      "id": "ma/core.py:__reduce__:6858",
+      "query": "Override of MaskedArray's __reduce__."
+    },
+    {
+      "id": "f2py/symbolic.py:as_terms:1059",
+      "query": "Return expression as TERMS expression."
+    },
+    {
+      "id": "lib/_function_base_impl.py:_weights_are_valid:385",
+      "query": "Validate weights array."
+    },
+    {
+      "id": "lib/_shape_base_impl.py:vsplit:958",
+      "query": "Split an array into multiple sub-arrays vertically (row-wise)."
+    },
+    {
+      "id": "matrixlib/defmatrix.py:H:975",
+      "query": "Returns the (complex) conjugate transpose of self."
+    },
+    {
+      "id": "polynomial/polyutils.py:getdomain:194",
+      "query": "Return a domain suitable for given abscissae."
+    },
+    {
+      "id": "ma/core.py:round:5610",
+      "query": "Return each element rounded to the given number of decimals."
+    },
+    {
+      "id": "lib/_scimath_impl.py:logn:350",
+      "query": "Take log base n of x."
+    },
+    {
+      "id": "_core/multiarray.py:copyto:1099",
+      "query": "copyto(dst, src, casting='same_kind', where=True)"
+    },
+    {
+      "id": "ma/core.py:_replace_return_type:8801",
+      "query": "Replace documentation of np function's return type."
+    },
+    {
+      "id": "ma/core.py:__iadd__:4422",
+      "query": "Add other to self in-place."
+    },
+    {
+      "id": "_core/_internal.py:data_as:279",
+      "query": "Return the data pointer cast to a particular c-types object."
+    },
+    {
+      "id": "f2py/f2py2e.py:run_compile:592",
+      "query": "Do it all in one call!"
+    },
+    {
+      "id": "matrixlib/defmatrix.py:A:844",
+      "query": "Return self as an ndarray object."
+    },
+    {
+      "id": "lib/recfunctions.py:_fix_defaults:345",
+      "query": "Update the fill_value and masked data of output from the default given in a dictionary defaults."
+    },
+    {
+      "id": "lib/_arraysetops_impl.py:unique_values:574",
+      "query": "Returns the unique elements of an input array x."
+    },
+    {
+      "id": "lib/_iotools.py:autostrip:148",
+      "query": "Wrapper to strip each member of the output of method."
+    },
+    {
+      "id": "lib/_utils_impl.py:info:414",
+      "query": "Get help information for an array, function, class, or module."
+    },
+    {
+      "id": "f2py/symbolic.py:replace_parenthesis:1212",
+      "query": "Replace substrings of input that are enclosed in parenthesis."
+    },
+    {
+      "id": "ma/core.py:getmask:1408",
+      "query": "Return the mask of a masked array, or nomask."
+    },
+    {
+      "id": "_core/arrayprint.py:from_data:1444",
+      "query": "This is a second way to initialize StructuredVoidFormat, using the raw data as input."
+    },
+    {
+      "id": "matrixlib/defmatrix.py:argmax:652",
+      "query": "Indexes of the maximum values along an axis."
+    },
+    {
+      "id": "f2py/crackfortran.py:character_backward_compatibility_hook:3627",
+      "query": "Previously, Fortran character was incorrectly treated as character*1."
+    },
+    {
+      "id": "lib/_arraysetops_impl.py:unique_inverse:521",
+      "query": "Find the unique elements of x and indices to reconstruct x."
+    },
+    {
+      "id": "_core/numeric.py:count_nonzero:451",
+      "query": "Counts the number of non-zero values in the array a."
+    },
+    {
+      "id": "lib/format.py:write_array:684",
+      "query": "Write an array to an NPY file, including a header."
+    },
+    {
+      "id": "_core/_internal.py:_fix_names:819",
+      "query": "Replace names which are None with the next unused f%d name"
+    },
+    {
+      "id": "polynomial/laguerre.py:laggrid2d:941",
+      "query": "Evaluate a 2-D Laguerre series on the Cartesian product of x and y."
+    },
+    {
+      "id": "_core/records.py:fromstring:756",
+      "query": "Create a record array from binary data"
+    },
+    {
+      "id": "f2py/_backends/_meson.py:write_meson_build:159",
+      "query": "Writes the meson build file at specified location"
+    },
+    {
+      "id": "f2py/symbolic.py:insert_quotes:1201",
+      "query": "Inverse of eliminate_quotes."
+    },
+    {
+      "id": "polynomial/chebyshev.py:chebsub:611",
+      "query": "Subtract one Chebyshev series from another."
+    },
+    {
+      "id": "_core/numeric.py:normalize_axis_tuple:1387",
+      "query": "Normalizes an axis argument into a tuple of non-negative integer axes."
+    },
+    {
+      "id": "_core/overrides.py:verify_matching_signatures:83",
+      "query": "Verify that a dispatcher function has the right signature."
+    },
+    {
+      "id": "lib/_function_base_impl.py:trapz:5095",
+      "query": "trapz is deprecated in NumPy 2.0."
+    },
+    {
+      "id": "polynomial/hermite_e.py:hermeval:797",
+      "query": "Evaluate an HermiteE series at points x."
+    },
+    {
+      "id": "lib/_arraypad_impl.py:_slice_at_axis:33",
+      "query": "Construct tuple of slices to slice an array in the given dimension."
+    },
+    {
+      "id": "polynomial/_polybase.py:_str_term_unicode:396",
+      "query": "String representation of single polynomial term using unicode characters for superscripts and subscripts."
+    },
+    {
+      "id": "linalg/_linalg.py:matrix_power:618",
+      "query": "Raise a square matrix to the (integer) power n."
+    },
+    {
+      "id": "random/_pickle.py:__randomstate_ctor:69",
+      "query": "Pickling helper function that returns a legacy RandomState-like object"
+    },
+    {
+      "id": "_core/strings.py:title:1190",
+      "query": "Return element-wise title cased version of string or unicode."
+    },
+    {
+      "id": "matrixlib/defmatrix.py:T:942",
+      "query": "Returns the transpose of the matrix."
+    },
+    {
+      "id": "ma/core.py:maximum_fill_value:374",
+      "query": "Return the minimum value that can be represented by the dtype of an object."
+    },
+    {
+      "id": "ma/core.py:fmask:8098",
+      "query": "Returns the filled array, or True if masked."
+    },
+    {
+      "id": "lib/_datasource.py:keys:129",
+      "query": "Return the keys of currently supported file openers."
+    },
+    {
+      "id": "f2py/symbolic.py:normalize:791",
+      "query": "Normalize Expr and apply basic evaluation methods."
+    },
+    {
+      "id": "ma/core.py:_check_fill_value:458",
+      "query": "Private function validating the given fill_value for the given dtype."
+    },
+    {
+      "id": "_core/multiarray.py:putmask:1149",
+      "query": "putmask(a, mask, values)"
+    },
+    {
+      "id": "_core/_internal.py:_add_trailing_padding:834",
+      "query": "Inject the specified number of padding bytes at the end of a dtype"
+    },
+    {
+      "id": "lib/_datasource.py:__init__:245",
+      "query": "Create a DataSource with a local path at destpath."
+    },
+    {
+      "id": "_core/multiarray.py:unravel_index:1054",
+      "query": "unravel_index(indices, shape, order='C')"
+    },
+    {
+      "id": "_core/getlimits.py:_float_to_str:112",
+      "query": "Converts float to str."
+    },
+    {
+      "id": "ma/timer_comparison.py:test_6:290",
+      "query": "Tests inplace w/ array"
+    },
+    {
+      "id": "ma/mrecords.py:__len__:171",
+      "query": "Returns the length"
+    },
+    {
+      "id": "ma/core.py:make_mask:1604",
+      "query": "Create a boolean mask from an array."
+    },
+    {
+      "id": "lib/_twodim_base_impl.py:triu_indices_from:1129",
+      "query": "Return the indices for the upper-triangle of arr."
+    },
+    {
+      "id": "ma/timer_comparison.py:test_4:213",
+      "query": "Test of take, transpose, inner, outer products."
+    },
+    {
+      "id": "lib/_polynomial_impl.py:polyint:261",
+      "query": "Return an antiderivative (indefinite integral) of a polynomial."
+    },
+    {
+      "id": "ma/core.py:putmask:7586",
+      "query": "Changes elements of an array based on conditional and input values."
+    },
+    {
+      "id": "f2py/symbolic.py:parse:164",
+      "query": "Parse a Fortran expression to a Expr."
+    },
+    {
+      "id": "_core/defchararray.py:isnumeric:1188",
+      "query": "For each element in self, return True if there are only numeric characters in the element."
+    },
+    {
+      "id": "lib/mixins.py:_reflected_binary_method:28",
+      "query": "Implement a reflected binary method with a ufunc, e.g., __radd__."
+    },
+    {
+      "id": "matrixlib/defmatrix.py:all:577",
+      "query": "Test whether all matrix elements along a given axis evaluate to True."
+    },
+    {
+      "id": "lib/recfunctions.py:_keep_fields:567",
+      "query": "Return a new array keeping only the fields in keep_names, and preserving the order of those fields."
+    },
+    {
+      "id": "ma/core.py:any:5059",
+      "query": "Returns True if any of the elements of a evaluate to True."
+    },
+    {
+      "id": "f2py/symbolic.py:contains:716",
+      "query": "Check if self contains other."
+    },
+    {
+      "id": "ma/extras.py:average:548",
+      "query": "Return the weighted average of array over the given axis."
+    },
+    {
+      "id": "fft/_helper.py:fftfreq:126",
+      "query": "Return the Discrete Fourier Transform sample frequencies."
+    },
+    {
+      "id": "f2py/auxfuncs.py:process_f2cmap_dict:933",
+      "query": "Update the Fortran-to-C type mapping dictionary with new mappings and return a list of successfully mapped C types."
+    },
+    {
+      "id": "_core/_string_helpers.py:english_capitalize:72",
+      "query": "Apply English case rules to convert the first character of an ASCII string to upper case."
+    },
+    {
+      "id": "testing/_private/utils.py:requires_memory:2564",
+      "query": "Decorator to skip a test if not enough memory is available"
+    },
+    {
+      "id": "testing/_private/utils.py:assert_array_almost_equal_nulp:1684",
+      "query": "Compare two arrays relatively to their spacing."
+    },
+    {
+      "id": "_core/fromnumeric.py:std:3870",
+      "query": "Compute the standard deviation along the specified axis."
+    },
+    {
+      "id": "lib/_npyio_impl.py:__dir__:82",
+      "query": "Enables dir(bagobj) to list the files in an NpzFile."
+    },
+    {
+      "id": "lib/_scimath_impl.py:power:442",
+      "query": "Return x to the power p, (x**p)."
+    },
+    {
+      "id": "ma/extras.py:unique:1305",
+      "query": "Finds the unique elements of an array."
+    },
+    {
+      "id": "_core/_internal.py:get_shape:378",
+      "query": "Deprecated getter for the _ctypes.shape property."
+    },
+    {
+      "id": "lib/_npyio_impl.py:_read:871",
+      "query": "Read a NumPy array from a text file."
+    },
+    {
+      "id": "_core/fromnumeric.py:var:4074",
+      "query": "Compute the variance along the specified axis."
+    },
+    {
+      "id": "lib/recfunctions.py:assign_fields_by_name:1234",
+      "query": "Assigns values from one structured array to another by field name."
+    },
+    {
+      "id": "matrixlib/defmatrix.py:mean:419",
+      "query": "Returns the average of the matrix elements along the given axis."
+    },
+    {
+      "id": "polynomial/polynomial.py:polyfit:1285",
+      "query": "Least-squares fit of a polynomial to data."
+    },
+    {
+      "id": "ma/core.py:mT:6313",
+      "query": "Return the matrix-transpose of the masked array."
+    },
+    {
+      "id": "lib/_polynomial_impl.py:polyder:368",
+      "query": "Return the derivative of the specified order of a polynomial."
+    },
+    {
+      "id": "lib/_datasource.py:abspath:593",
+      "query": "Return absolute path of file in the Repository directory."
+    },
+    {
+      "id": "linalg/_linalg.py:eig:1332",
+      "query": "Compute the eigenvalues and right eigenvectors of a square array."
+    },
+    {
+      "id": "lib/_npyio_impl.py:recfromcsv:2547",
+      "query": "Load ASCII data stored in a comma-separated file."
+    },
+    {
+      "id": "lib/_function_base_impl.py:angle:1650",
+      "query": "Return the angle of the complex argument."
+    },
+    {
+      "id": "ma/core.py:get_masked_subclass:686",
+      "query": "Return the youngest subclass of MaskedArray from a list of (masked) arrays."
+    },
+    {
+      "id": "_core/getlimits.py:_float_conv:102",
+      "query": "Converts float to conv."
+    },
+    {
+      "id": "_core/strings.py:strip:989",
+      "query": "For each element in a, return a copy with the leading and trailing characters removed."
+    },
+    {
+      "id": "lib/_utils_impl.py:_get_indent:186",
+      "query": "Determines the leading whitespace that could be removed from all the lines."
+    },
+    {
+      "id": "_core/fromnumeric.py:resize:1535",
+      "query": "Return a new array with the specified shape."
+    },
+    {
+      "id": "ma/core.py:isMaskedArray:6732",
+      "query": "Test whether input is an instance of MaskedArray."
+    },
+    {
+      "id": "f2py/symbolic.py:as_expr:928",
+      "query": "Convert non-Expr objects to Expr objects."
+    },
+    {
+      "id": "__init__.py:_mac_os_check:471",
+      "query": "Quick Sanity check for Mac OS look for accelerate build bugs."
+    },
+    {
+      "id": "_core/_ufunc_config.py:setbufsize:158",
+      "query": "Set the size of the buffer used in ufuncs."
+    },
+    {
+      "id": "polynomial/legendre.py:leggrid2d:956",
+      "query": "Evaluate a 2-D Legendre series on the Cartesian product of x and y."
+    },
+    {
+      "id": "ma/mrecords.py:soften_mask:400",
+      "query": "Forces the mask to soft"
+    },
+    {
+      "id": "ma/core.py:_insert_masked_print:4056",
+      "query": "Replace masked values with masked_print_option, casting all innermost dtypes to object."
+    },
+    {
+      "id": "_core/defchararray.py:rfind:1006",
+      "query": "For each element in self, return the highest index in the string where substring sub is found, such that sub is contained within [start, end]."
+    },
+    {
+      "id": "_core/arrayprint.py:_get_legacy_print_mode:367",
+      "query": "Return the legacy print mode as an int."
+    },
+    {
+      "id": "polynomial/hermite.py:hermval:799",
+      "query": "Evaluate an Hermite series at points x."
+    },
+    {
+      "id": "lib/_histograms_impl.py:_get_outer_edges:303",
+      "query": "Determine the outer bin edges to use, from either the data or the range argument"
+    },
+    {
+      "id": "lib/_iotools.py:has_nested_fields:59",
+      "query": "Returns whether one or several fields of a dtype are nested."
+    },
+    {
+      "id": "ma/core.py:__isub__:4440",
+      "query": "Subtract other from self in-place."
+    },
+    {
+      "id": "lib/_ufunclike_impl.py:isneginf:141",
+      "query": "Test element-wise for negative infinity, return result as bool array."
+    },
+    {
+      "id": "lib/recfunctions.py:_common_stride:891",
+      "query": "Returns the stride between the fields, or None if the stride is not constant."
+    },
+    {
+      "id": "_core/numeric.py:fromfunction:1849",
+      "query": "Construct an array by executing a function over each coordinate."
+    },
+    {
+      "id": "f2py/symbolic.py:as_ref:1023",
+      "query": "Return object as referencing expression."
+    },
+    {
+      "id": "linalg/_linalg.py:multi_dot:2842",
+      "query": "Compute the dot product of two or more arrays in a single function call, while automatically selecting the fastest evaluation order."
+    },
+    {
+      "id": "_core/numeric.py:array_equiv:2566",
+      "query": "Returns True if input arrays are shape consistent and all elements equal."
+    },
+    {
+      "id": "lib/_stride_tricks_impl.py:broadcast_shapes:434",
+      "query": "Broadcast the input shapes into a single shape."
+    },
+    {
+      "id": "_utils/_inspect.py:getargs:65",
+      "query": "Get information about the arguments accepted by a code object."
+    },
+    {
+      "id": "_typing/_add_docstring.py:add_newdoc:11",
+      "query": "Append _docstrings_list with a docstring for name."
+    },
+    {
+      "id": "_core/getlimits.py:_fr1:25",
+      "query": "fix rank > 0 --> rank-0"
+    },
+    {
+      "id": "lib/_npyio_impl.py:close:210",
+      "query": "Close the file."
+    },
+    {
+      "id": "ma/core.py:getdata:713",
+      "query": "Return the data of a masked array as an ndarray."
+    },
+    {
+      "id": "_core/einsumfunc.py:_find_contraction:87",
+      "query": "Finds the contraction for a given set of input and output sets."
+    },
+    {
+      "id": "polynomial/hermite.py:_normed_hermite_n:1551",
+      "query": "Evaluate a normalized Hermite polynomial."
+    },
+    {
+      "id": "polynomial/polyutils.py:_vander_nd_flat:433",
+      "query": "Like _vander_nd, but flattens the last len(degrees) axes into a single axis"
+    },
+    {
+      "id": "_core/fromnumeric.py:ravel:1905",
+      "query": "Return a contiguous flattened array."
+    },
+    {
+      "id": "_core/defchararray.py:isdecimal:1200",
+      "query": "For each element in self, return True if there are only decimal characters in the element."
+    },
+    {
+      "id": "lib/introspect.py:opt_func_info:9",
+      "query": "Returns a dictionary containing the currently supported CPU dispatched features for all optimized functions."
+    },
+    {
+      "id": "ctypeslib.py:_get_scalar_type_map:358",
+      "query": "Return a dictionary mapping native endian scalar dtype to ctypes types"
+    },
+    {
+      "id": "lib/_npyio_impl.py:get:283",
+      "query": "D.get(k,[,d]) returns D[k] if k in D, else d."
+    },
+    {
+      "id": "ma/core.py:harden_mask:3630",
+      "query": "Force the mask to hard, preventing unmasking by assignment."
+    },
+    {
+      "id": "lib/mixins.py:_inplace_binary_method:38",
+      "query": "Implement an in-place binary method with a ufunc, e.g., __iadd__."
+    },
+    {
+      "id": "_array_api_info.py:dtypes:186",
+      "query": "The array API data types supported by NumPy."
+    },
+    {
+      "id": "testing/_private/utils.py:assert_string_equal:1261",
+      "query": "Test if two strings are equal."
+    },
+    {
+      "id": "lib/format.py:_write_array_header:435",
+      "query": "Write the header for an array and returns the version used"
+    },
+    {
+      "id": "ma/core.py:__next__:2737",
+      "query": "Return the next value, or raise StopIteration."
+    },
+    {
+      "id": "lib/_twodim_base_impl.py:tri:378",
+      "query": "An array with ones at and below the given diagonal and zeros elsewhere."
+    },
+    {
+      "id": "ctypeslib.py:as_ctypes:561",
+      "query": "Create and return a ctypes object from a numpy array."
+    },
+    {
+      "id": "linalg/_linalg.py:eigvals:1134",
+      "query": "Compute the eigenvalues of a general matrix."
+    },
+    {
+      "id": "lib/_npyio_impl.py:_ensure_ndmin_ndarray:813",
+      "query": "This is a helper function of loadtxt and genfromtxt to ensure proper minimum dimension as requested"
+    },
+    {
+      "id": "ma/core.py:__add__:4316",
+      "query": "Add self to other, and return a new masked array."
+    },
+    {
+      "id": "lib/_function_base_impl.py:select:787",
+      "query": "Return an array drawn from elements in choicelist, depending on conditions."
+    },
+    {
+      "id": "testing/_private/utils.py:assert_array_almost_equal:1027",
+      "query": "Raises an AssertionError if two objects are not equal up to desired precision."
+    },
+    {
+      "id": "_utils/_inspect.py:strseq:131",
+      "query": "Recursively walk a sequence, stringifying each element."
+    },
+    {
+      "id": "fft/_pocketfft.py:irfft:416",
+      "query": "Computes the inverse of rfft."
+    },
+    {
+      "id": "_core/shape_base.py:_block:754",
+      "query": "Internal implementation of block based on repeated concatenation."
+    },
+    {
+      "id": "ma/extras.py:union1d:1502",
+      "query": "Union of two arrays."
+    },
+    {
+      "id": "f2py/symbolic.py:eliminate_quotes:1172",
+      "query": "Replace quoted substrings of input string."
+    },
+    {
+      "id": "polynomial/polynomial.py:polyvalfromroots:758",
+      "query": "Evaluate a polynomial specified by its roots at points x."
+    },
+    {
+      "id": "ma/core.py:filled:6679",
+      "query": "Return a copy with masked fields filled with a given value."
+    },
+    {
+      "id": "lib/_iotools.py:flatten_dtype:84",
+      "query": "Unpack a structured data-type by collapsing nested fields and/or fields with a shape."
+    },
+    {
+      "id": "ma/testutils.py:assert_mask_equal:283",
+      "query": "Asserts the equality of two masks."
+    },
+    {
+      "id": "lib/_npyio_impl.py:zipfile_factory:91",
+      "query": "Create a ZipFile."
+    },
+    {
+      "id": "_core/defchararray.py:__radd__:673",
+      "query": "Return (other + self), that is string concatenation, element-wise for a pair of array_likes of bytes_ or str_."
+    },
+    {
+      "id": "_core/defchararray.py:translate:1150",
+      "query": "For each element in self, return a copy of the string where all characters occurring in the optional argument deletechars are removed, and the remaining characters have been mapped through the given translation table."
+    },
+    {
+      "id": "lib/_polynomial_impl.py:polyval:703",
+      "query": "Evaluate a polynomial at specific values."
+    },
+    {
+      "id": "lib/_type_check_impl.py:mintypecode:26",
+      "query": "Return the character for the minimum-size type to which given types can be safely cast."
+    },
+    {
+      "id": "polynomial/polynomial.py:polyvander:1065",
+      "query": "Vandermonde matrix of given degree."
+    },
+    {
+      "id": "_array_api_info.py:devices:321",
+      "query": "The devices supported by NumPy."
+    },
+    {
+      "id": "_core/defchararray.py:__add__:662",
+      "query": "Return (self + other), that is string concatenation, element-wise for a pair of array_likes of str or unicode."
+    },
+    {
+      "id": "ma/core.py:mask_or:1756",
+      "query": "Combine two masks with the logical_or operator."
+    },
+    {
+      "id": "ma/core.py:_scalar_heuristic:3310",
+      "query": "Return whether elem is a scalar result of indexing arr, or None if undecidable without promoting nomask to a full mask"
+    },
+    {
+      "id": "polynomial/chebyshev.py:poly2cheb:347",
+      "query": "Convert a polynomial to a Chebyshev series."
+    },
+    {
+      "id": "ctypeslib.py:as_ctypes_type:463",
+      "query": "Convert a dtype into a ctypes type."
+    },
+    {
+      "id": "lib/_utils_impl.py:drop_metadata:715",
+      "query": "Returns the dtype unchanged if it contained no metadata or a copy of the dtype if it (or any of its structure dtypes) contained metadata."
+    },
+    {
+      "id": "lib/recfunctions.py:_get_fieldspec:72",
+      "query": "Produce a list of name/dtype pairs corresponding to the dtype fields"
+    },
+    {
+      "id": "_core/fromnumeric.py:squeeze:1622",
+      "query": "Remove axes of length one from a."
+    },
+    {
+      "id": "lib/_arraysetops_impl.py:_unique1d:339",
+      "query": "Find the unique elements of an array, ignoring shape."
+    },
+    {
+      "id": "polynomial/hermite.py:hermder:598",
+      "query": "Differentiate a Hermite series."
+    },
+    {
+      "id": "_core/shape_base.py:stack:381",
+      "query": "Join a sequence of arrays along a new axis."
+    },
+    {
+      "id": "ma/mrecords.py:_checknames:36",
+      "query": "Checks that field names descr are not reserved keywords."
+    },
+    {
+      "id": "linalg/_linalg.py:norm:2576",
+      "query": "Matrix or vector norm."
+    },
+    {
+      "id": "lib/mixins.py:_unary_method:53",
+      "query": "Implement a unary special method with a ufunc."
+    },
+    {
+      "id": "testing/_private/utils.py:_assert_valid_refcount:1549",
+      "query": "Check that ufuncs don't mishandle refcount of object 1."
+    },
+    {
+      "id": "_core/strings.py:rstrip:946",
+      "query": "For each element in a, return a copy with the trailing characters removed."
+    },
+    {
+      "id": "polynomial/laguerre.py:lagint:676",
+      "query": "Integrate a Laguerre series."
+    },
+    {
+      "id": "lib/_nanfunctions_impl.py:nanmin:254",
+      "query": "Return minimum of an array or minimum along an axis, ignoring any NaNs."
+    },
+    {
+      "id": "lib/_polynomial_impl.py:polysub:856",
+      "query": "Difference (subtraction) of two polynomials."
+    },
+    {
+      "id": "lib/_scimath_impl.py:arccos:497",
+      "query": "Compute the inverse cosine of x."
+    },
+    {
+      "id": "lib/format.py:read_array_header_2_0:532",
+      "query": "Read an array header from a filelike object using the 2.0 file format version."
+    },
+    {
+      "id": "polynomial/polyutils.py:_div:519",
+      "query": "Helper function used to implement the <type>div functions."
+    },
+    {
+      "id": "_core/defchararray.py:isalnum:847",
+      "query": "Returns true for each element if all characters in the string are alphanumeric and there is at least one character, false otherwise."
+    },
+    {
+      "id": "lib/_twodim_base_impl.py:triu_indices:1042",
+      "query": "Return the indices for the upper-triangle of an (n, m) array."
+    },
+    {
+      "id": "_core/_string_helpers.py:english_lower:16",
+      "query": "Apply English case rules to convert ASCII strings to all lower case."
+    },
+    {
+      "id": "lib/_shape_base_impl.py:split:804",
+      "query": "Split an array into multiple sub-arrays as views into ary."
+    },
+    {
+      "id": "testing/_private/extbuild.py:build_and_import_extension:17",
+      "query": "Build and imports a c-extension module modname from a list of function fragments functions."
+    },
+    {
+      "id": "_core/shape_base.py:_block_setup:960",
+      "query": "Returns (arrays, list_ndim, result_ndim, final_size)"
+    },
+    {
+      "id": "lib/_polynomial_impl.py:order:1209",
+      "query": "The order or degree of the polynomial"
+    },
+    {
+      "id": "ma/core.py:nmask:8104",
+      "query": "Returns the mask, True if masked, False if nomask."
+    },
+    {
+      "id": "_core/fromnumeric.py:put:514",
+      "query": "Replaces specified elements of an array with given values."
+    },
+    {
+      "id": "lib/_arraysetops_impl.py:union1d:1141",
+      "query": "Find the union of two arrays."
+    },
+    {
+      "id": "_core/shape_base.py:atleast_2d:81",
+      "query": "View inputs as arrays with at least two dimensions."
+    },
+    {
+      "id": "matrixlib/defmatrix.py:sum:293",
+      "query": "Returns the sum of the matrix elements, along the given axis."
+    },
+    {
+      "id": "lib/recfunctions.py:_izip_fields_flat:275",
+      "query": "Returns an iterator of concatenated fields from a sequence of arrays, collapsing any nested structure."
+    },
+    {
+      "id": "_core/arrayprint.py:array_str:1711",
+      "query": "Return a string representation of the data in an array."
+    },
+    {
+      "id": "lib/_shape_base_impl.py:hsplit:887",
+      "query": "Split an array into multiple sub-arrays horizontally (column-wise)."
+    },
+    {
+      "id": "_core/arrayprint.py:recurser:837",
+      "query": "By using this local function, we don't need to recurse with all the arguments."
+    },
+    {
+      "id": "_core/multiarray.py:busday_count:1614",
+      "query": "busday_count( begindates, enddates, weekmask='1111100', holidays=[], busdaycal=None, out=None )"
+    },
+    {
+      "id": "ma/core.py:real:4606",
+      "query": "The real part of the masked array."
+    },
+    {
+      "id": "_core/defchararray.py:find:823",
+      "query": "For each element, return the lowest index in the string where substring sub is found."
+    },
+    {
+      "id": "lib/_iotools.py:easy_dtype:823",
+      "query": "Convenience function to create a np.dtype object."
+    },
+    {
+      "id": "ma/testutils.py:approx:41",
+      "query": "Returns true if all components of a and b are equal to given tolerances."
+    },
+    {
+      "id": "polynomial/hermite.py:hermgrid3d:1061",
+      "query": "Evaluate a 3-D Hermite series on the Cartesian product of x, y, and z."
+    },
+    {
+      "id": "lib/_nanfunctions_impl.py:nanmean:955",
+      "query": "Compute the arithmetic mean along the specified axis, ignoring NaNs."
+    },
+    {
+      "id": "ma/core.py:ravel:4729",
+      "query": "Returns a 1D version of self, as a view."
+    },
+    {
+      "id": "ma/extras.py:flatnotmasked_contiguous:2034",
+      "query": "Find contiguous unmasked data in a masked array."
+    },
+    {
+      "id": "polynomial/legendre.py:poly2leg:100",
+      "query": "Convert a polynomial to a Legendre series."
+    },
+    {
+      "id": "lib/_function_base_impl.py:_vectorize_call:2593",
+      "query": "Vectorized call to func over positional args."
+    },
+    {
+      "id": "lib/_scimath_impl.py:arcsin:544",
+      "query": "Compute the inverse sine of x."
+    },
+    {
+      "id": "matrixlib/defmatrix.py:bmat:1042",
+      "query": "Build a matrix object from a string, nested sequence, or array."
+    },
+    {
+      "id": "_core/arrayprint.py:array2string:606",
+      "query": "Return a string representation of an array."
+    },
+    {
+      "id": "f2py/crackfortran.py:openhook:300",
+      "query": "Ensures that filename is opened with correct encoding parameter."
+    },
+    {
+      "id": "polynomial/hermite_e.py:_normed_hermite_e_n:1469",
+      "query": "Evaluate a normalized HermiteE polynomial."
+    },
+    {
+      "id": "_core/arrayprint.py:format_float_positional:1190",
+      "query": "Format a floating-point scalar as a decimal string in positional notation."
+    },
+    {
+      "id": "lib/_npyio_impl.py:_ensure_ndmin_ndarray_check_param:803",
+      "query": "Just checks if the param ndmin is supported on _ensure_ndmin_ndarray."
+    },
+    {
+      "id": "ma/core.py:_recursive_set_fill_value:426",
+      "query": "Create a fill value for a structured dtype."
+    },
+    {
+      "id": "lib/_scimath_impl.py:log10:294",
+      "query": "Compute the logarithm base 10 of x."
+    },
+    {
+      "id": "_core/arrayprint.py:_extendLine_pretty:801",
+      "query": "Extends line with nicely formatted (possibly multi-line) string word."
+    },
+    {
+      "id": "_core/numerictypes.py:_preprocess_dtype:368",
+      "query": "Preprocess dtype argument by: 1."
+    },
+    {
+      "id": "ctypeslib.py:_check_retval_:207",
+      "query": "This method is called when this class is used as the .restype attribute for a shared-library function, to automatically wrap the pointer into an array."
+    },
+    {
+      "id": "matrixlib/defmatrix.py:A1:874",
+      "query": "Return self as a flattened ndarray."
+    },
+    {
+      "id": "_core/getlimits.py:_fr0:17",
+      "query": "fix rank-0 --> rank-1"
+    },
+    {
+      "id": "lib/_histograms_impl.py:_hist_bin_auto:229",
+      "query": "Histogram bin estimator that uses the minimum width of the Freedman-Diaconis and Sturges estimators if the FD bin width is non-zero."
+    },
+    {
+      "id": "testing/_private/utils.py:assert_raises:1411",
+      "query": "assert_raises(exception_class, callable, *args, **kwargs) assert_raises(exception_class)"
+    },
+    {
+      "id": "lib/format.py:open_memmap:864",
+      "query": "Open a .npy file as a memory-mapped array."
+    },
+    {
+      "id": "random/__init__.py:__RandomState_ctor:197",
+      "query": "Return a RandomState instance."
+    },
+    {
+      "id": "ma/mrecords.py:__setstate__:448",
+      "query": "Restore the internal state of the masked array."
+    },
+    {
+      "id": "ma/core.py:_recursive_fill_value:221",
+      "query": "Recursively produce a fill value for dtype, calling f on scalar dtypes"
+    },
+    {
+      "id": "linalg/_linalg.py:transpose:214",
+      "query": "Transpose each matrix in a stack of matrices."
+    },
+    {
+      "id": "polynomial/chebyshev.py:chebweight:1835",
+      "query": "The weight function of the Chebyshev polynomials."
+    },
+    {
+      "id": "polynomial/polynomial.py:polymulx:289",
+      "query": "Multiply a polynomial by x."
+    },
+    {
+      "id": "lib/_function_base_impl.py:cov:2681",
+      "query": "Estimate a covariance matrix, given data and weights."
+    },
+    {
+      "id": "ma/core.py:choose:8052",
+      "query": "Use an index array to construct a new array from a list of choices."
+    },
+    {
+      "id": "ma/core.py:where:7960",
+      "query": "Return a masked array with elements from x or y, depending on condition."
+    },
+    {
+      "id": "matlib.py:zeros:110",
+      "query": "Return a matrix of given shape and type, filled with zeros."
+    },
+    {
+      "id": "_core/strings.py:swapcase:1110",
+      "query": "Return element-wise a copy of the string with uppercase characters converted to lowercase and vice versa."
+    },
+    {
+      "id": "lib/_arraypad_impl.py:_set_wrap_both:393",
+      "query": "Pad axis of arr with wrapped values."
+    },
+    {
+      "id": "__init__.py:_sanity_check:445",
+      "query": "Quick sanity checks for common bugs caused by environment."
+    },
+    {
+      "id": "fft/_pocketfft.py:irfft2:1607",
+      "query": "Computes the inverse of rfft2."
+    },
+    {
+      "id": "_core/getlimits.py:tiny:622",
+      "query": "Return the value for tiny, alias of smallest_normal."
+    },
+    {
+      "id": "_core/arrayprint.py:_formatArray:828",
+      "query": "formatArray is designed for two modes of operation:"
+    },
+    {
+      "id": "polynomial/chebyshev.py:chebval:1089",
+      "query": "Evaluate a Chebyshev series at points x."
+    },
+    {
+      "id": "lib/_arraysetops_impl.py:intersect1d:618",
+      "query": "Find the intersection of two arrays."
+    },
+    {
+      "id": "ma/core.py:var:5510",
+      "query": "Returns the variance of the array elements along given axis."
+    },
+    {
+      "id": "_core/numerictypes.py:issctype:187",
+      "query": "Determines whether the given object represents a scalar data-type."
+    },
+    {
+      "id": "lib/_histograms_impl.py:_hist_bin_sturges:53",
+      "query": "Sturges histogram bin estimator."
+    },
+    {
+      "id": "polynomial/_polybase.py:linspace:921",
+      "query": "Return x, y values at equally spaced points in domain."
+    },
+    {
+      "id": "lib/_arrayterator_impl.py:__array__:131",
+      "query": "Return corresponding data."
+    },
+    {
+      "id": "_core/getlimits.py:max:722",
+      "query": "Maximum value of given dtype."
+    },
+    {
+      "id": "_core/shape_base.py:vstack:221",
+      "query": "Stack arrays in sequence vertically (row wise)."
+    },
+    {
+      "id": "ma/core.py:__int__:4565",
+      "query": "Convert to int."
+    },
+    {
+      "id": "ma/core.py:_check_mask_axis:1870",
+      "query": "Check whether there are masked values along the given axis"
+    },
+    {
+      "id": "ma/extras.py:getdoc:255",
+      "query": "Retrieve the docstring and signature from the function."
+    },
+    {
+      "id": "_core/defchararray.py:rjust:1031",
+      "query": "Return an array with the elements of self right-justified in a string of length width."
+    },
+    {
+      "id": "matlib.py:eye:190",
+      "query": "Return a matrix with ones on the diagonal and zeros elsewhere."
+    },
+    {
+      "id": "_core/_dtype_ctypes.py:_from_ctypes_scalar:74",
+      "query": "Return the dtype type with endianness included if it's the case"
+    },
+    {
+      "id": "ma/core.py:__rsub__:4343",
+      "query": "Subtract self from other, and return a new masked array."
+    },
+    {
+      "id": "lib/_npyio_impl.py:savez:591",
+      "query": "Save several arrays into a single file in uncompressed .npz format."
+    },
+    {
+      "id": "lib/format.py:_wrap_header:387",
+      "query": "Takes a stringified header, and attaches the prefix and padding to it"
+    },
+    {
+      "id": "typing/mypy_plugin.py:get_type_analyze_hook:157",
+      "query": "Set the precision of platform-specific numpy.number subclasses."
+    },
+    {
+      "id": "_core/defchararray.py:swapcase:1125",
+      "query": "For each element in self, return a copy of the string with uppercase characters converted to lowercase and vice versa."
+    },
+    {
+      "id": "typing/mypy_plugin.py:_override_imports:139",
+      "query": "Override the first module-based import with new imports."
+    },
+    {
+      "id": "ma/core.py:iscontiguous:4990",
+      "query": "Return a boolean indicating whether the data is contiguous."
+    },
+    {
+      "id": "polynomial/__init__.py:set_default_printstyle:136",
+      "query": "Set the default format for the string representation of polynomials."
+    },
+    {
+      "id": "ma/core.py:__new__:2879",
+      "query": "Create a new masked array from scratch."
+    },
+    {
+      "id": "lib/_function_base_impl.py:unwrap:1708",
+      "query": "Unwrap by taking the complement of large deltas with respect to the period."
+    },
+    {
+      "id": "_core/defchararray.py:argsort:721",
+      "query": "Return the indices that sort the array lexicographically."
+    },
+    {
+      "id": "ma/extras.py:clump_masked:2232",
+      "query": "Returns a list of slices corresponding to the masked clumps of a 1-D array."
+    },
+    {
+      "id": "ma/core.py:take:6211",
+      "query": "Take elements from a masked array along an axis."
+    },
+    {
+      "id": "testing/_private/utils.py:assert_approx_equal:594",
+      "query": "Raises an AssertionError if two items are not equal up to significant digits."
+    },
+    {
+      "id": "lib/_function_base_impl.py:_ureduce:3834",
+      "query": "Internal Function. Call func with a as first argument swapping the axes to use extended axis on functions that don't support it natively."
+    },
+    {
+      "id": "polynomial/polynomial.py:polyadd:216",
+      "query": "Add one polynomial to another."
+    },
+    {
+      "id": "_core/multiarray.py:may_share_memory:1411",
+      "query": "may_share_memory(a, b, /, max_work=None)"
+    },
+    {
+      "id": "polynomial/polynomial.py:polyval:663",
+      "query": "Evaluate a polynomial at points x."
+    },
+    {
+      "id": "_core/fromnumeric.py:all:2590",
+      "query": "Test whether all array elements along a given axis evaluate to True."
+    },
+    {
+      "id": "lib/_function_base_impl.py:disp:2088",
+      "query": "Display a message on a device."
+    },
+    {
+      "id": "lib/_nanfunctions_impl.py:nanstd:1906",
+      "query": "Compute the standard deviation along the specified axis, while ignoring NaNs."
+    },
+    {
+      "id": "_core/numeric.py:ones_like:214",
+      "query": "Return an array of ones with the same shape and type as a given array."
+    },
+    {
+      "id": "_core/numeric.py:full_like:368",
+      "query": "Return a full array with the same shape and type as a given array."
+    },
+    {
+      "id": "_core/strings.py:_to_bytes_or_str_array:98",
+      "query": "Helper function to cast a result back into an array with the appropriate dtype if an object array must be used as an intermediary."
+    },
+    {
+      "id": "_core/einsumfunc.py:_parse_possible_contraction:221",
+      "query": "Compute the cost (removed size + flops) and resultant indices for performing the contraction specified by positions."
+    },
+    {
+      "id": "polynomial/_polybase.py:cutdeg:710",
+      "query": "Truncate series to the given degree."
+    },
+    {
+      "id": "ma/core.py:_flatsequence:1854",
+      "query": "Generates a flattened version of the sequence."
+    },
+    {
+      "id": "f2py/symbolic.py:as_array:995",
+      "query": "Return object as ARRAY expression (array constant)."
+    },
+    {
+      "id": "ma/core.py:_deprecate_argsort_axis:85",
+      "query": "Adjust the axis passed to argsort, warning if necessary"
+    },
+    {
+      "id": "ma/core.py:enable:2473",
+      "query": "Set the enabling shrink to shrink."
+    },
+    {
+      "id": "_core/fromnumeric.py:transpose:631",
+      "query": "Returns an array with axes transposed."
+    },
+    {
+      "id": "_core/numeric.py:tensordot:969",
+      "query": "Compute tensor dot product along specified axes."
+    },
+    {
+      "id": "_core/einsumfunc.py:_optimal_path:147",
+      "query": "Computes all possible pair contractions, sieves the results based on memory_limit and returns the lowest cost path."
+    },
+    {
+      "id": "ma/mrecords.py:addfield:740",
+      "query": "Adds a new field to the masked record array"
+    },
+    {
+      "id": "ma/core.py:shrink_mask:3734",
+      "query": "Reduce a mask to nomask when possible."
+    },
+    {
+      "id": "ma/core.py:__ipow__:4531",
+      "query": "Raise self to the power other, in place."
+    },
+    {
+      "id": "linalg/_linalg.py:svdvals:1832",
+      "query": "Returns the singular values of a matrix (or a stack of matrices) x."
+    },
+    {
+      "id": "ma/core.py:cumprod:5385",
+      "query": "Return the cumulative product of the array elements over the given axis."
+    },
+    {
+      "id": "testing/_private/utils.py:assert_raises_regex:1440",
+      "query": "assert_raises_regex(exception_class, expected_regexp, callable, *args, **kwargs) assert_raises_regex(exception_class, expected_regexp)"
+    },
+    {
+      "id": "_core/numeric.py:ones:139",
+      "query": "Return a new array of given shape and type, filled with ones."
+    },
+    {
+      "id": "lib/_array_utils_impl.py:byte_bounds:12",
+      "query": "Returns pointers to the end-points of an array."
+    },
+    {
+      "id": "ma/core.py:__setitem__:3423",
+      "query": "x.__setitem__(i, y) <==> x[i]=y"
+    },
+    {
+      "id": "polynomial/_polybase.py:fit:952",
+      "query": "Least squares fit to data."
+    },
+    {
+      "id": "lib/_histograms_impl.py:_hist_bin_fd:199",
+      "query": "The Freedman-Diaconis histogram bin estimator."
+    },
+    {
+      "id": "ma/mrecords.py:copy:407",
+      "query": "Returns a copy of the masked record."
+    },
+    {
+      "id": "_core/strings.py:lower:1073",
+      "query": "Return an array with the elements converted to lowercase."
+    },
+    {
+      "id": "lib/_datasource.py:exists:616",
+      "query": "Test if path exists prepending Repository base URL to path."
+    },
+    {
+      "id": "matlib.py:randn:278",
+      "query": "Return a random matrix with data from the \"standard normal\" distribution."
+    },
+    {
+      "id": "lib/_npyio_impl.py:values:301",
+      "query": "D.values() returns a set-like object providing a view on the values"
+    },
+    {
+      "id": "lib/_function_base_impl.py:_get_ufunc_and_otypes:2524",
+      "query": "Return (ufunc, otypes)."
+    },
+    {
+      "id": "polynomial/chebyshev.py:chebline:476",
+      "query": "Chebyshev series whose graph is a straight line."
+    },
+    {
+      "id": "lib/format.py:read_array:762",
+      "query": "Read an array from an NPY file."
+    },
+    {
+      "id": "_core/arrayprint.py:dtype_is_implied:1495",
+      "query": "Determine if the given dtype is implied by the representation of its values."
+    },
+    {
+      "id": "_core/fromnumeric.py:nonzero:2019",
+      "query": "Return the indices of the elements that are non-zero."
+    },
+    {
+      "id": "lib/_function_base_impl.py:hanning:3266",
+      "query": "Return the Hanning window."
+    },
+    {
+      "id": "_core/fromnumeric.py:choose:334",
+      "query": "Construct an array from an index array and a list of arrays to choose from."
+    },
+    {
+      "id": "_core/fromnumeric.py:prod:3329",
+      "query": "Return the product of array elements over a given axis."
+    },
+    {
+      "id": "_core/_dtype.py:_is_packed:251",
+      "query": "Checks whether the structured data type in 'dtype' has a simple layout, where all the fields are in order, and follow each other with no alignment padding."
+    },
+    {
+      "id": "testing/_private/utils.py:assert_no_gc_cycles:2513",
+      "query": "Fail if the given callable produces any reference cycles."
+    },
+    {
+      "id": "lib/_function_base_impl.py:kaiser:3618",
+      "query": "Return the Kaiser window."
+    },
+    {
+      "id": "_core/_ufunc_config.py:seterr:21",
+      "query": "Set how floating-point errors are handled."
+    },
+    {
+      "id": "lib/recfunctions.py:_izip_fields:288",
+      "query": "Returns an iterator of concatenated fields from a sequence of arrays."
+    },
+    {
+      "id": "_core/fromnumeric.py:argmin:1350",
+      "query": "Returns the indices of the minimum values along an axis."
+    },
+    {
+      "id": "lib/_function_base_impl.py:_parse_gufunc_signature:2153",
+      "query": "Parse string signatures for a generalized universal function."
+    },
+    {
+      "id": "lib/_index_tricks_impl.py:ix_:35",
+      "query": "Construct an open mesh from multiple sequences."
+    },
+    {
+      "id": "_core/shape_base.py:_block_check_depths_match:558",
+      "query": "Recursive function checking that the depths of nested lists in arrays all match."
+    },
+    {
+      "id": "ma/extras.py:compress_rows:993",
+      "query": "Suppress whole rows of a 2-D array that contain masked values."
+    },
+    {
+      "id": "polynomial/chebyshev.py:chebint:964",
+      "query": "Integrate a Chebyshev series."
+    },
+    {
+      "id": "ma/core.py:tolist:6347",
+      "query": "Return the data portion of the masked array as a hierarchical Python list."
+    },
+    {
+      "id": "ma/core.py:getmaskarray:1471",
+      "query": "Return the mask of a masked array, or full boolean array of False."
+    },
+    {
+      "id": "polynomial/legendre.py:legfit:1246",
+      "query": "Least squares fit of Legendre series to data."
+    },
+    {
+      "id": "lib/_type_check_impl.py:imag:132",
+      "query": "Return the imaginary part of the complex argument."
+    },
+    {
+      "id": "lib/_arraysetops_impl.py:setxor1d:714",
+      "query": "Find the set exclusive-or of two arrays."
+    },
+    {
+      "id": "lib/_datasource.py:open:483",
+      "query": "Open and return file-like object."
+    },
+    {
+      "id": "ma/core.py:__itruediv__:4512",
+      "query": "True divide self by other in-place."
+    },
+    {
+      "id": "polynomial/polynomial.py:polysub:252",
+      "query": "Subtract one polynomial from another."
+    },
+    {
+      "id": "f2py/f2py2e.py:filter_files:514",
+      "query": "Filter files by prefix and suffix."
+    },
+    {
+      "id": "ma/testutils.py:almost:65",
+      "query": "Returns True if a and b are equal up to decimal places."
+    },
+    {
+      "id": "_core/strings.py:center:655",
+      "query": "Return a copy of a with its elements centered in a string of length width."
+    },
+    {
+      "id": "_core/strings.py:find:234",
+      "query": "For each element, return the lowest index in the string where substring sub is found, such that sub is contained in the range [start, end)."
+    },
+    {
+      "id": "_core/fromnumeric.py:clip:2242",
+      "query": "Clip (limit) the values in an array."
+    },
+    {
+      "id": "matlib.py:repmat:331",
+      "query": "Repeat a 0-D to 2-D array or matrix MxN times."
+    },
+    {
+      "id": "_core/multiarray.py:where:384",
+      "query": "where(condition, [x, y], /)"
+    },
+    {
+      "id": "testing/_private/utils.py:print_assert_equal:427",
+      "query": "Test if two objects are equal, and print an error message if test fails."
+    },
+    {
+      "id": "lib/_histograms_impl.py:_hist_bin_rice:76",
+      "query": "Rice histogram bin estimator."
+    },
+    {
+      "id": "_core/fromnumeric.py:take:110",
+      "query": "Take elements from an array along an axis."
+    },
+    {
+      "id": "lib/_histograms_impl.py:_ptp:22",
+      "query": "Peak-to-peak value of x."
+    },
+    {
+      "id": "lib/_twodim_base_impl.py:vander:548",
+      "query": "Generate a Vandermonde matrix."
+    },
+    {
+      "id": "linalg/_linalg.py:vector_norm:3482",
+      "query": "Computes the vector norm of a vector (or batch of vectors) x."
+    },
+    {
+      "id": "_core/overrides.py:array_function_from_dispatcher:173",
+      "query": "Like array_function_dispatcher, but with function arguments flipped."
+    },
+    {
+      "id": "_core/_machar.py:__init__:104",
+      "query": "float_conv - convert integer to float (array) int_conv - convert float (array) to integer float_to_float - convert float array to float float_to_str - convert array float to str title - description of used floating point numbers"
+    },
+    {
+      "id": "matrixlib/defmatrix.py:tolist:270",
+      "query": "Return the matrix as a (possibly nested) list."
+    },
+    {
+      "id": "lib/format.py:read_magic:225",
+      "query": "Read the magic string to get the version of the file format."
+    },
+    {
+      "id": "__config__.py:show:118",
+      "query": "Show libraries and system information on which NumPy was built and is being used"
+    },
+    {
+      "id": "polynomial/hermite_e.py:hermegrid2d:933",
+      "query": "Evaluate a 2-D HermiteE series on the Cartesian product of x and y."
+    },
+    {
+      "id": "f2py/crackfortran.py:myeval:2297",
+      "query": "Like eval but returns only integers and floats"
+    },
+    {
+      "id": "ma/core.py:is_mask:1525",
+      "query": "Return True if m is a valid, standard mask."
+    },
+    {
+      "id": "polynomial/legendre.py:legdiv:534",
+      "query": "Divide one Legendre series by another."
+    },
+    {
+      "id": "testing/_private/utils.py:check_free_memory:2586",
+      "query": "Check whether free_bytes amount of memory is currently free."
+    },
+    {
+      "id": "polynomial/laguerre.py:lagsub:349",
+      "query": "Subtract one Laguerre series from another."
+    },
+    {
+      "id": "lib/_shape_base_impl.py:dsplit:1012",
+      "query": "Split array into multiple sub-arrays along the 3rd axis (depth)."
+    },
+    {
+      "id": "_core/numerictypes.py:maximum_sctype:124",
+      "query": "Return the scalar type of highest precision of the same kind as the input."
+    },
+    {
+      "id": "polynomial/_polybase.py:fromroots:1043",
+      "query": "Return series instance that has the specified roots."
+    },
+    {
+      "id": "f2py/symbolic.py:traverse:660",
+      "query": "Traverse expression tree with visit function."
+    },
+    {
+      "id": "polynomial/_polybase.py:_generate_string:349",
+      "query": "Generate the full string representation of the polynomial, using term_method to generate each polynomial term."
+    },
+    {
+      "id": "lib/_nanfunctions_impl.py:nansum:636",
+      "query": "Return the sum of array elements over a given axis treating Not a Numbers (NaNs) as zero."
+    },
+    {
+      "id": "_array_api_info.py:default_device:107",
+      "query": "The default device used for new NumPy arrays."
+    },
+    {
+      "id": "ma/extras.py:ediff1d:1267",
+      "query": "Compute the differences between consecutive elements of an array."
+    },
+    {
+      "id": "f2py/crackfortran.py:readfortrancode:357",
+      "query": "Read fortran codes from files and 1) Get rid of comments, line continuations, and empty lines; lower cases."
+    },
+    {
+      "id": "ma/core.py:argmax:5775",
+      "query": "Returns array of indices of the maximum values along the given axis."
+    },
+    {
+      "id": "lib/_shape_base_impl.py:put_along_axis:183",
+      "query": "Put values into the destination array by matching 1d index and data slices."
+    },
+    {
+      "id": "typing/mypy_plugin.py:get_additional_deps:167",
+      "query": "Handle all import-based overrides."
+    },
+    {
+      "id": "testing/_private/utils.py:integer_repr:1877",
+      "query": "Return the signed-magnitude interpretation of the binary representation of x."
+    },
+    {
+      "id": "polynomial/polyutils.py:_gridnd:503",
+      "query": "Helper function used to implement the <type>grid<n>d functions."
+    },
+    {
+      "id": "polynomial/laguerre.py:lagdiv:509",
+      "query": "Divide one Laguerre series by another."
+    },
+    {
+      "id": "_core/records.py:fromfile:840",
+      "query": "Create an array from binary file data"
+    },
+    {
+      "id": "_core/_internal.py:_view_is_safe:538",
+      "query": "Checks safety of a view involving object arrays, for example when doing::"
+    },
+    {
+      "id": "lib/_iotools.py:_decode_line:11",
+      "query": "Decode bytes from binary input streams."
+    },
+    {
+      "id": "polynomial/hermite_e.py:hermeint:677",
+      "query": "Integrate a Hermite_e series."
+    },
+    {
+      "id": "ma/mrecords.py:_fieldmask:164",
+      "query": "Alias to mask."
+    },
+    {
+      "id": "ma/core.py:masked_object:2255",
+      "query": "Mask the array x where the data are exactly equal to value."
+    },
+    {
+      "id": "ma/core.py:_mareconstruct:6581",
+      "query": "Internal function that builds a new MaskedArray from the information stored in a pickle."
+    },
+    {
+      "id": "_core/fromnumeric.py:argmax:1252",
+      "query": "Returns the indices of the maximum values along an axis."
+    },
+    {
+      "id": "testing/_private/utils.py:memusage:144",
+      "query": "Return memory usage of running python."
+    },
+    {
+      "id": "f2py/crackfortran.py:markinnerspaces:1650",
+      "query": "The function replace all spaces in the input variable line which are surrounded with quotation marks, with the triplet \"@_@\"."
+    },
+    {
+      "id": "f2py/_src_pyf.py:parse_structure:55",
+      "query": "Return a list of tuples for each function or subroutine each tuple is the start and end of a subroutine or function to be expanded."
+    },
+    {
+      "id": "_core/numerictypes.py:issubdtype:472",
+      "query": "Returns True if first argument is a typecode lower/equal in type hierarchy."
+    },
+    {
+      "id": "_core/defchararray.py:rstrip:1065",
+      "query": "For each element in self, return a copy with the trailing characters removed."
+    },
+    {
+      "id": "_core/multiarray.py:shares_memory:1332",
+      "query": "shares_memory(a, b, /, max_work=None)"
+    },
+    {
+      "id": "matrixlib/defmatrix.py:min:691",
+      "query": "Return the minimum value along an axis."
+    },
+    {
+      "id": "polynomial/chebyshev.py:_zseries_to_cseries:158",
+      "query": "Convert z-series to a Chebyshev series."
+    },
+    {
+      "id": "_utils/__init__.py:set_module:16",
+      "query": "Private decorator for overriding __module__ on a function or class."
+    },
+    {
+      "id": "polynomial/polyutils.py:trimseq:37",
+      "query": "Remove small Poly series coefficients."
+    },
+    {
+      "id": "linalg/_linalg.py:matmul:3303",
+      "query": "Computes the matrix product."
+    },
+    {
+      "id": "ma/core.py:accumulate:1157",
+      "query": "Accumulate target along axis after filling with y fill value."
+    },
+    {
+      "id": "ma/core.py:all:5018",
+      "query": "Returns True if all elements evaluate to True."
+    },
+    {
+      "id": "lib/_nanfunctions_impl.py:nanargmax:573",
+      "query": "Return the indices of the maximum values in the specified axis ignoring NaNs."
+    },
+    {
+      "id": "polynomial/laguerre.py:lagval:798",
+      "query": "Evaluate a Laguerre series at points x."
+    },
+    {
+      "id": "lib/_histograms_impl.py:histogram:690",
+      "query": "Compute the histogram of a dataset."
+    },
+    {
+      "id": "testing/print_coercion_tables.py:print_new_cast_table:84",
+      "query": "Prints new casts, the values given are default \"can-cast\" values, not actual ones."
+    },
+    {
+      "id": "lib/_nanfunctions_impl.py:nancumprod:888",
+      "query": "Return the cumulative product of array elements over a given axis treating Not a Numbers (NaNs) as one."
+    },
+    {
+      "id": "_utils/_inspect.py:formatargspec:140",
+      "query": "Format an argument spec from the 4 values returned by getargspec."
+    },
+    {
+      "id": "ma/extras.py:flatnotmasked_edges:1926",
+      "query": "Find the indices of the first and last unmasked values."
+    },
+    {
+      "id": "ma/core.py:asarray:8596",
+      "query": "Convert the input to a masked array of the given data-type."
+    },
+    {
+      "id": "polynomial/_polybase.py:has_samewindow:225",
+      "query": "Check if windows match."
+    },
+    {
+      "id": "lib/_datasource.py:_fullpath:580",
+      "query": "Return complete path for path."
+    },
+    {
+      "id": "lib/_type_check_impl.py:real_if_close:490",
+      "query": "If input is complex with all imaginary parts close to zero, return real parts."
+    },
+    {
+      "id": "lib/_datasource.py:exists:427",
+      "query": "Test if path exists."
+    },
+    {
+      "id": "_core/fromnumeric.py:diagonal:1696",
+      "query": "Return specified diagonals."
+    },
+    {
+      "id": "lib/_nanfunctions_impl.py:nanvar:1716",
+      "query": "Compute the variance along the specified axis, while ignoring NaNs."
+    },
+    {
+      "id": "ma/core.py:display:2452",
+      "query": "Display the string to print for masked values."
+    },
+    {
+      "id": "lib/_type_check_impl.py:common_type:647",
+      "query": "Return a scalar type which is common to the input arrays."
+    },
+    {
+      "id": "testing/_private/utils.py:memusage:132",
+      "query": "Return virtual memory size in bytes of the running python."
+    },
+    {
+      "id": "lib/_function_base_impl.py:hamming:3368",
+      "query": "Return the Hamming window."
+    },
+    {
+      "id": "_core/einsumfunc.py:_can_dot:442",
+      "query": "Checks if we can use BLAS (np.tensordot) call and its beneficial to do so."
+    },
+    {
+      "id": "lib/format.py:dtype_to_descr:245",
+      "query": "Get a serializable descriptor from the dtype."
+    },
+    {
+      "id": "lib/_function_base_impl.py:copy:899",
+      "query": "Return an array copy of the given object."
+    },
+    {
+      "id": "polynomial/polynomial.py:polyint:546",
+      "query": "Integrate a polynomial."
+    },
+    {
+      "id": "lib/_npyio_impl.py:save:502",
+      "query": "Save an array to a binary file in NumPy .npy format."
+    },
+    {
+      "id": "ma/core.py:masked_not_equal:2113",
+      "query": "Mask an array where *not* equal to a given value."
+    },
+    {
+      "id": "ma/extras.py:vander:2273",
+      "query": "Masked values in the input array result in rows of zeros."
+    },
+    {
+      "id": "f2py/crackfortran.py:param_parse:3058",
+      "query": "Recursively parse array dimensions."
+    },
+    {
+      "id": "typing/mypy_plugin.py:_index:131",
+      "query": "Identify the first ImportFrom instance the specified id."
+    },
+    {
+      "id": "polynomial/laguerre.py:lagline:215",
+      "query": "Laguerre series whose graph is a straight line."
+    },
+    {
+      "id": "f2py/symbolic.py:as_ternary:1017",
+      "query": "Return object as TERNARY expression (cond?expr1:expr2)."
+    },
+    {
+      "id": "_core/fromnumeric.py:ndim:3524",
+      "query": "Return the number of dimensions of an array."
+    },
+    {
+      "id": "lib/_nanfunctions_impl.py:nanpercentile:1229",
+      "query": "Compute the qth percentile of the data along the specified axis, while ignoring nan values."
+    },
+    {
+      "id": "lib/_datasource.py:_findfile:340",
+      "query": "Searches for path and returns full path if found."
+    },
+    {
+      "id": "linalg/_linalg.py:matrix_rank:2011",
+      "query": "Return matrix rank of array using SVD method"
+    },
+    {
+      "id": "ma/core.py:filled:624",
+      "query": "Return input as an ~numpy.ndarray, with masked values replaced by fill_value."
+    },
+    {
+      "id": "f2py/crackfortran.py:param_eval:2996",
+      "query": "Creates a dictionary of indices and values for each parameter in a parameter array to be evaluated later."
+    },
+    {
+      "id": "ma/core.py:get_object_signature:129",
+      "query": "Get the signature from obj"
+    },
+    {
+      "id": "ma/extras.py:mask_cols:1213",
+      "query": "Mask columns of a 2D array that contain masked values."
+    },
+    {
+      "id": "testing/_private/utils.py:nulp_diff:1799",
+      "query": "For each item in x and y, return the number of representable floating points between them."
+    },
+    {
+      "id": "testing/_private/utils.py:decorate_methods:1456",
+      "query": "Apply a decorator to all methods in a class matching a regular expression."
+    },
+    {
+      "id": "_core/numeric.py:cross:1523",
+      "query": "Return the cross product of two (arrays of) vectors."
+    },
+    {
+      "id": "testing/_private/utils.py:run_threaded:2688",
+      "query": "Runs a function many times in parallel"
+    },
+    {
+      "id": "_core/getlimits.py:_str_smallest_subnormal:88",
+      "query": "Return the string representation of the smallest subnormal."
+    },
+    {
+      "id": "lib/_scimath_impl.py:log:244",
+      "query": "Compute the natural logarithm of x."
+    },
+    {
+      "id": "lib/_function_base_impl.py:blackman:3059",
+      "query": "Return the Blackman window."
+    },
+    {
+      "id": "_core/defchararray.py:replace:994",
+      "query": "For each element in self, return a copy of the string with all occurrences of substring old replaced by new."
+    },
+    {
+      "id": "_core/fromnumeric.py:sum:2339",
+      "query": "Sum of array elements over a given axis."
+    },
+    {
+      "id": "lib/_arraypad_impl.py:_pad_simple:86",
+      "query": "Pad array on all sides with either a single value or undefined values."
+    },
+    {
+      "id": "linalg/_linalg.py:cross:3224",
+      "query": "Returns the cross product of 3-element vectors."
+    },
+    {
+      "id": "lib/_shape_base_impl.py:take_along_axis:58",
+      "query": "Take values from the input array by matching 1d index and data slices."
+    },
+    {
+      "id": "polynomial/legendre.py:legweight:1537",
+      "query": "Weight function of the Legendre polynomials."
+    },
+    {
+      "id": "_core/getlimits.py:_discovered_machar:370",
+      "query": "Create MachAr instance with found information on float types"
+    },
+    {
+      "id": "ma/core.py:masked_less:2059",
+      "query": "Mask an array where less than a given value."
+    },
+    {
+      "id": "_core/strings.py:_clean_args:115",
+      "query": "Helper function for delegating arguments to Python string functions."
+    },
+    {
+      "id": "polynomial/laguerre.py:lagmul:443",
+      "query": "Multiply one Laguerre series by another."
+    },
+    {
+      "id": "ma/extras.py:notmasked_edges:1982",
+      "query": "Find the indices of the first and last unmasked values along an axis."
+    },
+    {
+      "id": "_core/defchararray.py:istitle:911",
+      "query": "Returns true for each element if the element is a titlecased string and there is at least one character, false otherwise."
+    },
+    {
+      "id": "lib/_nanfunctions_impl.py:nancumsum:819",
+      "query": "Return the cumulative sum of array elements over a given axis treating Not a Numbers (NaNs) as zero."
+    },
+    {
+      "id": "lib/recfunctions.py:structured_to_unstructured:941",
+      "query": "Converts an n-D structured array into an (n+1)-D unstructured array."
+    },
+    {
+      "id": "linalg/_linalg.py:_multi_dot_three:2961",
+      "query": "Find the best order for three arrays and do the multiplication."
+    },
+    {
+      "id": "_core/numeric.py:isfortran:521",
+      "query": "Check if the array is Fortran contiguous but *not* C contiguous."
+    },
+    {
+      "id": "ma/core.py:masked_equal:2140",
+      "query": "Mask an array where equal to a given value."
+    },
+    {
+      "id": "_core/multiarray.py:busday_offset:1512",
+      "query": "busday_offset( dates, offsets, roll='raise', weekmask='1111100', holidays=None, busdaycal=None, out=None )"
+    },
+    {
+      "id": "testing/overrides.py:allows_array_function_override:69",
+      "query": "Determine if a Numpy function can be overridden via __array_function__"
+    },
+    {
+      "id": "lib/recfunctions.py:_zip_descr:213",
+      "query": "Combine the dtype description of a series of arrays."
+    },
+    {
+      "id": "lib/_datasource.py:listdir:682",
+      "query": "List files in the source Repository."
+    },
+    {
+      "id": "f2py/capi_maps.py:sign2map:483",
+      "query": "varname,ctype,atype init,init.r,init.i,pytype vardebuginfo,vardebugshowvalue,varshowvalue varrformat"
+    },
+    {
+      "id": "testing/_private/utils.py:tempdir:2081",
+      "query": "Context manager to provide a temporary test folder."
+    },
+    {
+      "id": "lib/recfunctions.py:merge_arrays:365",
+      "query": "Merge arrays field by field."
+    },
+    {
+      "id": "ma/core.py:__ifloordiv__:4493",
+      "query": "Floor divide self by other in-place."
+    },
+    {
+      "id": "f2py/crackfortran.py:analyzeline:991",
+      "query": "Reads each line in the input file in sequence and updates global vars."
+    },
+    {
+      "id": "_core/_dtype.py:_byte_order_str:166",
+      "query": "Normalize byteorder to '<' or '>'"
+    },
+    {
+      "id": "lib/_npyio_impl.py:keys:295",
+      "query": "D.keys() returns a set-like object providing a view on the keys"
+    },
+    {
+      "id": "ma/extras.py:flatten_inplace:380",
+      "query": "Flatten a sequence in place."
+    },
+    {
+      "id": "lib/_function_base_impl.py:interp:1506",
+      "query": "One-dimensional linear interpolation for monotonically increasing sample points."
+    },
+    {
+      "id": "ma/core.py:__pow__:4406",
+      "query": "Raise self to the power other, masking the potential NaNs/Infs"
+    },
+    {
+      "id": "testing/overrides.py:get_overridable_numpy_array_functions:50",
+      "query": "List all numpy functions overridable via __array_function__"
+    },
+    {
+      "id": "lib/_arraysetops_impl.py:unique_counts:469",
+      "query": "Find the unique elements and counts of an input array x."
+    },
+    {
+      "id": "polynomial/polynomial.py:polyroots:1482",
+      "query": "Compute the roots of a polynomial."
+    },
+    {
+      "id": "_core/arrayprint.py:_leading_trailing:408",
+      "query": "Keep only the N-D corners (leading and trailing edges) of an array."
+    },
+    {
+      "id": "polynomial/_polybase.py:convert:785",
+      "query": "Convert series to a different kind and/or domain and/or window."
+    },
+    {
+      "id": "lib/_function_base_impl.py:_compute_virtual_index:4590",
+      "query": "Compute the floating point indexes of an array for the linear interpolation of quantiles."
+    },
+    {
+      "id": "lib/_function_base_impl.py:piecewise:659",
+      "query": "Evaluate a piecewise-defined function."
+    },
+    {
+      "id": "_core/multiarray.py:datetime_as_string:1689",
+      "query": "datetime_as_string(arr, unit=None, timezone='naive', casting='same_kind')"
+    },
+    {
+      "id": "_core/arrayprint.py:format_float_scientific:1109",
+      "query": "Format a floating-point scalar as a decimal string in scientific notation."
+    },
+    {
+      "id": "_core/arrayprint.py:dtype_short_repr:1537",
+      "query": "Convert a dtype to a short form which evaluates to the same dtype."
+    },
+    {
+      "id": "ma/core.py:__idiv__:4474",
+      "query": "Divide self by other in-place."
+    },
+    {
+      "id": "testing/_private/utils.py:_no_tracing:2655",
+      "query": "Decorator to temporarily turn off tracing for the duration of a test."
+    },
+    {
+      "id": "_core/multiarray.py:vdot:857",
+      "query": "vdot(a, b, /)"
+    },
+    {
+      "id": "polynomial/legendre.py:legsub:366",
+      "query": "Subtract one Legendre series from another."
+    },
+    {
+      "id": "_core/numeric.py:isscalar:1928",
+      "query": "Returns True if the type of element is a scalar type."
+    },
+    {
+      "id": "_utils/_inspect.py:ismethod:13",
+      "query": "Return true if the object is an instance method."
+    },
+    {
+      "id": "lib/_function_base_impl.py:extract:1991",
+      "query": "Return the elements of an array that satisfy some condition."
+    },
+    {
+      "id": "lib/_histograms_impl.py:_unsigned_subtract:333",
+      "query": "Subtract two values where a >= b, and produce an unsigned result"
+    },
+    {
+      "id": "lib/_npyio_impl.py:recfromtxt:2502",
+      "query": "Load ASCII data from a file and return it in a record array."
+    },
+    {
+      "id": "_core/arrayprint.py:get_printoptions:319",
+      "query": "Return the current print options."
+    },
+    {
+      "id": "_core/overrides.py:array_function_dispatch:105",
+      "query": "Decorator for adding dispatch with the __array_function__ protocol."
+    }
+  ]
+}

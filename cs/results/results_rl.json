@@ -1,0 +1,189 @@
+{
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "epochs": 8,
+  "retrieval_dev": {
+    "bm25": {
+      "n": 613,
+      "recall@1": 0.19412724306688417,
+      "recall@5": 0.3817292006525285,
+      "mrr@10": 0.27689414536885987
+    },
+    "embed": {
+      "n": 613,
+      "recall@1": 0.3181076672104405,
+      "recall@5": 0.5905383360522023,
+      "mrr@10": 0.43670667288122433
+    },
+    "hybrid": {
+      "n": 613,
+      "recall@1": 0.3572593800978793,
+      "recall@5": 0.6084828711256117,
+      "mrr@10": 0.4633587094435382
+    }
+  },
+  "retrieval_test": {
+    "bm25": {
+      "n": 613,
+      "recall@1": 0.233278955954323,
+      "recall@5": 0.4029363784665579,
+      "mrr@10": 0.308400010357596
+    },
+    "embed": {
+      "n": 613,
+      "recall@1": 0.3278955954323002,
+      "recall@5": 0.5970636215334421,
+      "mrr@10": 0.44110023563530903
+    },
+    "hybrid": {
+      "n": 613,
+      "recall@1": 0.35073409461663946,
+      "recall@5": 0.6101141924959217,
+      "mrr@10": 0.4668440404982004
+    }
+  },
+  "heldout_test_rl": {
+    "fixed_bm25_k5": {
+      "reward_mean": 0.17396411092985317,
+      "reward_std": 0.0,
+      "recall_mean": 0.4029363784665579
+    },
+    "fixed_hybrid_k1": {
+      "reward_mean": 0.0634910277324633,
+      "reward_std": 0.0,
+      "recall_mean": 0.35073409461663946
+    },
+    "fixed_hybrid_k5": {
+      "reward_mean": 0.2536541598694943,
+      "reward_std": 0.0,
+      "recall_mean": 0.6101141924959217
+    },
+    "fixed_abstain": {
+      "reward_mean": 0.0,
+      "reward_std": 0.0,
+      "recall_mean": 0.0
+    },
+    "oracle_upper_bound": {
+      "reward_mean": 0.6056769983686787,
+      "reward_std": 0.0
+    },
+    "eps_greedy": {
+      "reward_mean": 0.2536541598694943,
+      "reward_std": 0.0,
+      "recall_mean": 0.6101141924959217,
+      "recall_std": 0.0,
+      "abstain_rate_mean": 0.0
+    },
+    "ucb1": {
+      "reward_mean": 0.2536541598694943,
+      "reward_std": 0.0,
+      "recall_mean": 0.6101141924959217,
+      "recall_std": 0.0,
+      "abstain_rate_mean": 0.0
+    },
+    "linucb": {
+      "reward_mean": 0.2775986949429038,
+      "reward_std": 0.011588052743964752,
+      "recall_mean": 0.5693311582381729,
+      "recall_std": 0.01091889104775301,
+      "abstain_rate_mean": 0.05285481239804242
+    }
+  },
+  "linucb_action_distribution": {
+    "bm25_k5": {
+      "mean_pct": 0.1895595432300163,
+      "std_pct": 0.08874388254486135
+    },
+    "hybrid_k1": {
+      "mean_pct": 0.06851549755301796,
+      "std_pct": 0.03702776106782671
+    },
+    "hybrid_k5": {
+      "mean_pct": 0.6890701468189234,
+      "std_pct": 0.062235284432477514
+    },
+    "abstain": {
+      "mean_pct": 0.05285481239804242,
+      "std_pct": 0.0062418030896277295
+    }
+  },
+  "offline_log_replay_dev": {
+    "linucb": {
+      "matched": 172,
+      "total": 613,
+      "match_rate": 0.2805872756933116,
+      "mean_reward": 0.29784883720930233
+    },
+    "fixed_hybrid_k5": {
+      "matched": 166,
+      "total": 613,
+      "match_rate": 0.2707993474714519,
+      "mean_reward": 0.27578313253012054
+    },
+    "fixed_bm25_k5": {
+      "matched": 126,
+      "total": 613,
+      "match_rate": 0.20554649265905384,
+      "mean_reward": 0.17642857142857135
+    }
+  },
+  "shifted_conditions": {
+    "noisy_feedback_linucb_reward_mean": 0.25959216965742254,
+    "noisy_feedback_linucb_reward_std": 0.03206126991259721
+  },
+  "reward_hacking_analysis": [
+    {
+      "label": "Healthy\n(Guarded)",
+      "reward": 0.2816802610114193,
+      "recall": 0.5856443719412724,
+      "abstain_rate": 0.04404567699836868,
+      "counts": {
+        "bm25_k5": 47,
+        "hybrid_k1": 79,
+        "hybrid_k5": 460,
+        "abstain": 27
+      }
+    },
+    {
+      "label": "Hack 1:\nRefusal Collapse",
+      "reward": 0.20492659053833612,
+      "recall": 0.3572593800978793,
+      "abstain_rate": 0.531810766721044,
+      "counts": {
+        "bm25_k5": 21,
+        "hybrid_k1": 6,
+        "hybrid_k5": 260,
+        "abstain": 326
+      }
+    },
+    {
+      "label": "Hack 2:\nCost Collapse",
+      "reward": 0.21787928221859706,
+      "recall": 0.3458401305057096,
+      "abstain_rate": 0.3083197389885807,
+      "counts": {
+        "bm25_k5": 424,
+        "hybrid_k1": 0,
+        "hybrid_k5": 0,
+        "abstain": 189
+      }
+    },
+    {
+      "label": "Hack 3:\nList Bloat",
+      "reward": 0.2676019575856444,
+      "recall": 0.5905383360522023,
+      "abstain_rate": 0.057096247960848286,
+      "counts": {
+        "bm25_k5": 24,
+        "hybrid_k1": 6,
+        "hybrid_k5": 548,
+        "abstain": 35
+      }
+    }
+  ]
+}
